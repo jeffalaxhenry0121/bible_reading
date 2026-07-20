@@ -1,0 +1,1519 @@
+{
+  "schemaVersion": 2,
+  "id": "genesis_1",
+  "bookId": "genesis",
+  "chapter": 1,
+  "revision": 2,
+  "title": {
+    "en": "Genesis 1",
+    "ko": "창세기 1장"
+  },
+  "summaryKo": "옛날 옛날, 아무것도 없던 아주 먼 옛날, 하나님이 이 세상을 만드셨어요.",
+  "closingKo": "하나님은 이렇게 엿새 동안 온 세상을 만드시고, “참 좋다!” 하고 활짝 웃으셨답니다.",
+  "verses": [
+    {
+      "number": 1,
+      "english": "In the beginning God created the heavens and the earth.",
+      "translationKo": "아주 먼 옛날, 세상이 처음 시작될 때, 하나님이 하늘과 땅을 만드셨어요.",
+      "vocabulary": [
+        {
+          "english": "In the beginning",
+          "meaningKo": "태초에, 처음에"
+        },
+        {
+          "english": "God",
+          "meaningKo": "하나님"
+        },
+        {
+          "english": "create",
+          "meaningKo": "만들다"
+        },
+        {
+          "english": "heaven / heavens",
+          "meaningKo": "하늘"
+        },
+        {
+          "english": "earth",
+          "meaningKo": "땅, 지구"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "english": "Now the earth was formless and empty, darkness was over the surface of the deep, and the Spirit of God was hovering over the waters.",
+      "translationKo": "그런데 땅은 아직 아무 모양도 없이 텅 비어 있었어요. 깊은 물 위에는 캄캄한 어둠만 있었지요. 그때 하나님의 영이 물 위를 둥둥 떠다니고 계셨어요.",
+      "vocabulary": [
+        {
+          "english": "Now",
+          "meaningKo": "그런데, 그때"
+        },
+        {
+          "english": "formless",
+          "meaningKo": "모양이 없는"
+        },
+        {
+          "english": "empty",
+          "meaningKo": "비어 있는"
+        },
+        {
+          "english": "darkness",
+          "meaningKo": "어두움"
+        },
+        {
+          "english": "be over something",
+          "meaningKo": "~ 위에 있다, ~을 덮고 있다"
+        },
+        {
+          "english": "surface",
+          "meaningKo": "겉, 위쪽"
+        },
+        {
+          "english": "the deep",
+          "meaningKo": "깊은 물, 깊은 바다"
+        },
+        {
+          "english": "Spirit",
+          "meaningKo": "하나님의 영"
+        },
+        {
+          "english": "hover",
+          "meaningKo": "둥둥 떠다니다"
+        },
+        {
+          "english": "hover over",
+          "meaningKo": "~ 위를 떠다니다"
+        },
+        {
+          "english": "waters",
+          "meaningKo": "물들, 바닷물"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "english": "And God said, “Let there be light,” and there was light.",
+      "translationKo": "하나님이 말씀하셨어요. “빛아, 생겨라!” 그러자 정말로 빛이 짠! 하고 생겨났어요.",
+      "vocabulary": [
+        {
+          "english": "said",
+          "meaningKo": "말했다 (say의 과거형)"
+        },
+        {
+          "english": "Let there be ~",
+          "meaningKo": "~이 생겨라, ~이 있으라"
+        },
+        {
+          "english": "light",
+          "meaningKo": "빛"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "english": "God saw that the light was good, and he separated the light from the darkness.",
+      "translationKo": "하나님이 그 빛을 보시고 “참 좋다!” 하고 흐뭇해하셨어요. 그리고 빛과 어둠을 둘로 나누셨어요.",
+      "vocabulary": [
+        {
+          "english": "saw",
+          "meaningKo": "보았다 (see의 과거형)"
+        },
+        {
+          "english": "good",
+          "meaningKo": "좋은"
+        },
+        {
+          "english": "separate",
+          "meaningKo": "나누다"
+        },
+        {
+          "english": "from ~",
+          "meaningKo": "~로부터, ~에서"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "english": "God called the light “day,” and the darkness he called “night.” And there was evening, and there was morning—the first day.",
+      "translationKo": "하나님은 빛을 “낮”이라고 부르시고, 어둠은 “밤”이라고 부르셨어요. 저녁이 되고, 또 아침이 되었어요. 이렇게 첫째 날이 지나갔답니다.",
+      "vocabulary": [
+        {
+          "english": "call",
+          "meaningKo": "부르다, 이름 짓다"
+        },
+        {
+          "english": "day",
+          "meaningKo": "낮 / 날"
+        },
+        {
+          "english": "night",
+          "meaningKo": "밤"
+        },
+        {
+          "english": "evening",
+          "meaningKo": "저녁"
+        },
+        {
+          "english": "morning",
+          "meaningKo": "아침"
+        },
+        {
+          "english": "first",
+          "meaningKo": "첫째, 처음"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "english": "And God said, “Let there be a vault between the waters to separate water from water.”",
+      "translationKo": "하나님이 또 말씀하셨어요. “물과 물 사이에 하늘이 생겨서, 위에 있는 물과 아래에 있는 물을 나누어라.”",
+      "vocabulary": [
+        {
+          "english": "vault",
+          "meaningKo": "하늘 지붕 (하늘처럼 둥글게 덮인 것)"
+        },
+        {
+          "english": "between",
+          "meaningKo": "~ 사이에"
+        },
+        {
+          "english": "separate A from B",
+          "meaningKo": "A와 B를 나누다"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "english": "So God made the vault and separated the water under the vault from the water above it. And it was so.",
+      "translationKo": "그러자 정말로 하늘이 생기고, 하늘 아래 물과 하늘 위 물이 나뉘었어요. 하나님 말씀대로 정말 그렇게 되었답니다.",
+      "vocabulary": [
+        {
+          "english": "So",
+          "meaningKo": "그래서"
+        },
+        {
+          "english": "made",
+          "meaningKo": "만들었다 (make의 과거형)"
+        },
+        {
+          "english": "under",
+          "meaningKo": "~ 아래에"
+        },
+        {
+          "english": "above",
+          "meaningKo": "~ 위에"
+        },
+        {
+          "english": "And it was so.",
+          "meaningKo": "그대로 되었다. / 정말 그렇게 되었다."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "english": "God called the vault “sky.” And there was evening, and there was morning—the second day.",
+      "translationKo": "하나님은 그 하늘을 “하늘”이라고 부르셨어요. 저녁이 되고, 또 아침이 되었어요. 이렇게 둘째 날이 지나갔답니다.",
+      "vocabulary": [
+        {
+          "english": "sky",
+          "meaningKo": "하늘"
+        },
+        {
+          "english": "second",
+          "meaningKo": "둘째"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "english": "And God said, “Let the water under the sky be gathered to one place, and let dry ground appear.” And it was so.",
+      "translationKo": "하나님이 말씀하셨어요. “하늘 아래 물은 한곳으로 모이고, 마른 땅은 쑥 나타나거라.” 그러자 정말로 그렇게 되었어요.",
+      "vocabulary": [
+        {
+          "english": "gather",
+          "meaningKo": "모으다"
+        },
+        {
+          "english": "be gathered to ~",
+          "meaningKo": "~으로 모이다, 모이게 되다"
+        },
+        {
+          "english": "place",
+          "meaningKo": "장소, 곳"
+        },
+        {
+          "english": "dry",
+          "meaningKo": "마른, 건조한"
+        },
+        {
+          "english": "ground",
+          "meaningKo": "땅"
+        },
+        {
+          "english": "appear",
+          "meaningKo": "나타나다"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "english": "God called the dry ground “land,” and the gathered waters he called “seas.” And God saw that it was good.",
+      "translationKo": "하나님은 마른 땅을 “육지”라고 부르시고, 모인 물은 “바다”라고 부르셨어요. 하나님이 보시니 참 좋았어요.",
+      "vocabulary": [
+        {
+          "english": "land",
+          "meaningKo": "뭍, 육지"
+        },
+        {
+          "english": "seas",
+          "meaningKo": "바다들"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "english": "Then God said, “Let the land produce vegetation: seed-bearing plants and trees on the land that bear fruit with seed in it, according to their various kinds.” And it was so.",
+      "translationKo": "하나님이 이번엔 이렇게 말씀하셨어요. “땅에서 풀과 나무가 자라나거라. 씨를 맺는 풀도, 씨가 든 열매를 맺는 나무도, 종류대로 생겨나게 하여라.” 그러자 정말로 그렇게 되었어요.",
+      "vocabulary": [
+        {
+          "english": "Then",
+          "meaningKo": "그때, 그리고"
+        },
+        {
+          "english": "produce",
+          "meaningKo": "(식물을) 내다, 자라게 하다"
+        },
+        {
+          "english": "vegetation",
+          "meaningKo": "풀과 나무, 식물들"
+        },
+        {
+          "english": "seed",
+          "meaningKo": "씨"
+        },
+        {
+          "english": "bear",
+          "meaningKo": "(열매·씨를) 맺다"
+        },
+        {
+          "english": "seed-bearing",
+          "meaningKo": "씨를 맺는"
+        },
+        {
+          "english": "plant",
+          "meaningKo": "식물, 풀"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "on something",
+          "meaningKo": "~ 위에, ~에"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "with ~",
+          "meaningKo": "~이 있는, ~와 함께"
+        },
+        {
+          "english": "in ~",
+          "meaningKo": "~ 안에"
+        },
+        {
+          "english": "according to",
+          "meaningKo": "~에 따라, ~대로"
+        },
+        {
+          "english": "their",
+          "meaningKo": "그들의"
+        },
+        {
+          "english": "various",
+          "meaningKo": "여러 가지의"
+        },
+        {
+          "english": "kind / kinds",
+          "meaningKo": "종류"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "english": "The land produced vegetation: plants bearing seed according to their kinds and trees bearing fruit with seed in it according to their kinds. And God saw that it was good.",
+      "translationKo": "정말로 땅에서 풀과 나무가 쑥쑥 돋아났어요. 씨를 맺는 풀도, 씨가 든 열매를 맺는 나무도 저마다 종류대로 자라났답니다. 하나님이 보시니 참 좋았어요.",
+      "vocabulary": []
+    },
+    {
+      "number": 13,
+      "english": "And there was evening, and there was morning—the third day.",
+      "translationKo": "저녁이 되고, 또 아침이 되었어요. 이렇게 셋째 날이 지나갔답니다.",
+      "vocabulary": [
+        {
+          "english": "third",
+          "meaningKo": "셋째"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "english": "And God said, “Let there be lights in the vault of the sky to separate the day from the night, and let them serve as signs to mark sacred times, and days and years,",
+      "translationKo": "하나님이 또 말씀하셨어요. “하늘에 빛들이 생겨서 낮과 밤을 나누고, 특별한 때와 날과 해를 알려 주는 표가 되어라.",
+      "vocabulary": [
+        {
+          "english": "lights",
+          "meaningKo": "빛들 (해·달·별처럼 빛나는 것들)"
+        },
+        {
+          "english": "the vault of the sky",
+          "meaningKo": "하늘"
+        },
+        {
+          "english": "serve as",
+          "meaningKo": "~의 역할을 하다, ~이 되다"
+        },
+        {
+          "english": "sign",
+          "meaningKo": "표, 표시"
+        },
+        {
+          "english": "mark",
+          "meaningKo": "표시하다, 알리다"
+        },
+        {
+          "english": "sacred",
+          "meaningKo": "특별한"
+        },
+        {
+          "english": "time / times",
+          "meaningKo": "때, 시간"
+        },
+        {
+          "english": "year / years",
+          "meaningKo": "해, 년"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "english": "and let them be lights in the vault of the sky to give light on the earth.” And it was so.",
+      "translationKo": "그 빛들이 하늘에서 땅을 환하게 비추게 하여라.” 그러자 정말로 그렇게 되었어요.",
+      "vocabulary": [
+        {
+          "english": "give",
+          "meaningKo": "주다"
+        },
+        {
+          "english": "give light on ~",
+          "meaningKo": "~을 비추다"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "english": "God made two great lights—the greater light to govern the day and the lesser light to govern the night. He also made the stars.",
+      "translationKo": "하나님은 커다란 빛 두 개를 만드셨어요. 더 큰 빛인 해는 낮을 다스리게 하시고, 더 작은 빛인 달은 밤을 다스리게 하셨지요. 그리고 반짝이는 별들도 만드셨어요.",
+      "vocabulary": [
+        {
+          "english": "two",
+          "meaningKo": "둘, 두"
+        },
+        {
+          "english": "great",
+          "meaningKo": "큰"
+        },
+        {
+          "english": "greater",
+          "meaningKo": "더 큰"
+        },
+        {
+          "english": "govern",
+          "meaningKo": "다스리다"
+        },
+        {
+          "english": "lesser",
+          "meaningKo": "더 작은"
+        },
+        {
+          "english": "also",
+          "meaningKo": "또한"
+        },
+        {
+          "english": "star / stars",
+          "meaningKo": "별"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "english": "God set them in the vault of the sky to give light on the earth,",
+      "translationKo": "하나님은 그 빛들을 하늘에 두셔서 땅을 환하게 비추게 하셨어요.",
+      "vocabulary": [
+        {
+          "english": "set",
+          "meaningKo": "두다, 놓다"
+        },
+        {
+          "english": "them",
+          "meaningKo": "그것들을"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "english": "to govern the day and the night, and to separate light from darkness. And God saw that it was good.",
+      "translationKo": "그렇게 낮과 밤을 다스리고, 빛과 어둠을 나누게 하셨답니다. 하나님이 보시니 참 좋았어요.",
+      "vocabulary": []
+    },
+    {
+      "number": 19,
+      "english": "And there was evening, and there was morning—the fourth day.",
+      "translationKo": "저녁이 되고, 또 아침이 되었어요. 이렇게 넷째 날이 지나갔답니다.",
+      "vocabulary": [
+        {
+          "english": "fourth",
+          "meaningKo": "넷째"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "english": "And God said, “Let the water teem with living creatures, and let birds fly above the earth across the vault of the sky.”",
+      "translationKo": "하나님이 말씀하셨어요. “물속에는 살아있는 생물들이 가득하고, 새들은 땅 위 하늘을 훨훨 날아다니게 하여라.”",
+      "vocabulary": [
+        {
+          "english": "teem (with)",
+          "meaningKo": "(~으로) 가득하다"
+        },
+        {
+          "english": "living",
+          "meaningKo": "살아있는"
+        },
+        {
+          "english": "creature",
+          "meaningKo": "생물"
+        },
+        {
+          "english": "bird / birds",
+          "meaningKo": "새"
+        },
+        {
+          "english": "fly",
+          "meaningKo": "날다"
+        },
+        {
+          "english": "across",
+          "meaningKo": "~을 가로질러, ~을 지나"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "english": "So God created the great creatures of the sea and every living thing with which the water teems and that moves about in it, according to their kinds, and every winged bird according to its kind. And God saw that it was good.",
+      "translationKo": "그렇게 하나님은 바다의 커다란 생물들과, 물속을 가득 채우고 헤엄치는 모든 생물들을 종류대로 만드셨어요. 날개 달린 새들도 종류대로 만드셨지요. 하나님이 보시니 참 좋았어요.",
+      "vocabulary": [
+        {
+          "english": "every",
+          "meaningKo": "모든"
+        },
+        {
+          "english": "living thing",
+          "meaningKo": "살아있는 것, 생물"
+        },
+        {
+          "english": "which",
+          "meaningKo": "(~하는) 것"
+        },
+        {
+          "english": "move",
+          "meaningKo": "움직이다"
+        },
+        {
+          "english": "move about",
+          "meaningKo": "이리저리 움직이다"
+        },
+        {
+          "english": "wing",
+          "meaningKo": "날개"
+        },
+        {
+          "english": "winged",
+          "meaningKo": "날개가 있는"
+        },
+        {
+          "english": "its",
+          "meaningKo": "그것의"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "english": "God blessed them and said, “Be fruitful and increase in number and fill the water in the seas, and let the birds increase on the earth.”",
+      "translationKo": "하나님은 그것들을 축복하시며 말씀하셨어요. “아기를 많이 낳아서 불어나고, 바닷물을 가득 채워라. 새들도 땅 위에서 점점 늘어나게 하여라.”",
+      "vocabulary": [
+        {
+          "english": "bless",
+          "meaningKo": "축복하다"
+        },
+        {
+          "english": "fruitful",
+          "meaningKo": "열매를 많이 맺는 → 여기서는 ‘많이 새끼를 낳는’"
+        },
+        {
+          "english": "Be fruitful",
+          "meaningKo": "많이 낳아라"
+        },
+        {
+          "english": "increase",
+          "meaningKo": "늘어나다, 불어나다"
+        },
+        {
+          "english": "increase in number",
+          "meaningKo": "수가 늘어나다"
+        },
+        {
+          "english": "number",
+          "meaningKo": "수, 숫자"
+        },
+        {
+          "english": "fill",
+          "meaningKo": "채우다"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "english": "And there was evening, and there was morning—the fifth day.",
+      "translationKo": "저녁이 되고, 또 아침이 되었어요. 이렇게 다섯째 날이 지나갔답니다.",
+      "vocabulary": [
+        {
+          "english": "fifth",
+          "meaningKo": "다섯째"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "english": "And God said, “Let the land produce living creatures according to their kinds: the livestock, the creatures that move along the ground, and the wild animals, each according to its kind.” And it was so.",
+      "translationKo": "하나님이 말씀하셨어요. “땅에서 살아있는 생물들이 종류대로 생겨나거라. 가축도, 땅을 기어 다니는 생물도, 들짐승도 저마다 종류대로 생겨나거라.” 그러자 정말로 그렇게 되었어요.",
+      "vocabulary": [
+        {
+          "english": "livestock",
+          "meaningKo": "가축 (소, 양처럼 사람이 기르는 동물)"
+        },
+        {
+          "english": "move along",
+          "meaningKo": "~을 따라 움직이다, 기어 다니다"
+        },
+        {
+          "english": "wild",
+          "meaningKo": "야생의, 들의"
+        },
+        {
+          "english": "wild animal",
+          "meaningKo": "들짐승, 야생 동물"
+        },
+        {
+          "english": "each",
+          "meaningKo": "각각"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "english": "God made the wild animals according to their kinds, the livestock according to their kinds, and all the creatures that move along the ground according to their kinds. And God saw that it was good.",
+      "translationKo": "하나님은 들짐승도 종류대로, 가축도 종류대로, 땅을 기어 다니는 모든 생물도 종류대로 만드셨어요. 하나님이 보시니 참 좋았어요.",
+      "vocabulary": [
+        {
+          "english": "all",
+          "meaningKo": "모든"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "english": "Then God said, “Let us make mankind in our image, in our likeness, so that they may rule over the fish in the sea and the birds in the sky, over the livestock and all the wild animals, and over all the creatures that move along the ground.”",
+      "translationKo": "그때 하나님이 말씀하셨어요. “자, 우리 모습을 닮은 사람을 만들자. 그래서 그 사람이 바다의 물고기와 하늘의 새와 가축과 모든 들짐승, 그리고 땅을 기어 다니는 모든 생물을 다스리게 하자.”",
+      "vocabulary": [
+        {
+          "english": "Let us ~",
+          "meaningKo": "우리가 ~하자"
+        },
+        {
+          "english": "mankind",
+          "meaningKo": "인류, 사람"
+        },
+        {
+          "english": "image",
+          "meaningKo": "모습"
+        },
+        {
+          "english": "likeness",
+          "meaningKo": "비슷한 모습"
+        },
+        {
+          "english": "in our image / in our likeness",
+          "meaningKo": "우리의 모습을 따라, 우리와 닮게"
+        },
+        {
+          "english": "so that",
+          "meaningKo": "~하도록, 그래서"
+        },
+        {
+          "english": "may",
+          "meaningKo": "~할 수 있다, ~하게 하다"
+        },
+        {
+          "english": "rule",
+          "meaningKo": "다스리다"
+        },
+        {
+          "english": "rule over",
+          "meaningKo": "~을 다스리다"
+        },
+        {
+          "english": "fish",
+          "meaningKo": "물고기"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "english": "So God created mankind in his own image, in the image of God he created them; male and female he created them.",
+      "translationKo": "그렇게 하나님은 사람을 자신과 닮은 모습으로 만드셨어요. 남자와 여자로 만드셨답니다.",
+      "vocabulary": [
+        {
+          "english": "his own",
+          "meaningKo": "자기 자신의"
+        },
+        {
+          "english": "male",
+          "meaningKo": "남자"
+        },
+        {
+          "english": "female",
+          "meaningKo": "여자"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "english": "God blessed them and said to them, “Be fruitful and increase in number; fill the earth and subdue it. Rule over the fish in the sea and the birds in the sky and over every living creature that moves on the ground.”",
+      "translationKo": "하나님은 그들을 축복하시며 말씀하셨어요. “아기를 많이 낳아서 불어나고, 땅을 가득 채우며 다스려라. 바다의 물고기와 하늘의 새와, 땅 위를 다니는 모든 생물을 다스려라.”",
+      "vocabulary": [
+        {
+          "english": "said to them",
+          "meaningKo": "그들에게 말했다"
+        },
+        {
+          "english": "subdue",
+          "meaningKo": "다스리다"
+        },
+        {
+          "english": "moves on the ground",
+          "meaningKo": "땅 위를 움직이다"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "english": "Then God said, “I give you every seed-bearing plant on the face of the whole earth and every tree that has fruit with seed in it. They will be yours for food.",
+      "translationKo": "하나님이 이어서 말씀하셨어요. “온 땅 위에 있는, 씨 맺는 모든 풀과 씨가 든 열매를 맺는 모든 나무를 너희에게 줄게. 그것들이 너희 음식이 될 거야.",
+      "vocabulary": [
+        {
+          "english": "I",
+          "meaningKo": "나"
+        },
+        {
+          "english": "you",
+          "meaningKo": "너희"
+        },
+        {
+          "english": "the face of the earth",
+          "meaningKo": "온 땅 위"
+        },
+        {
+          "english": "whole",
+          "meaningKo": "전체의, 온"
+        },
+        {
+          "english": "yours",
+          "meaningKo": "너희의 것"
+        },
+        {
+          "english": "for ~",
+          "meaningKo": "~을 위해, ~로"
+        },
+        {
+          "english": "for food",
+          "meaningKo": "음식으로"
+        },
+        {
+          "english": "food",
+          "meaningKo": "음식"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "english": "And to all the beasts of the earth and all the birds in the sky and all the creatures that move along the ground—everything that has the breath of life in it—I give every green plant for food.” And it was so.",
+      "translationKo": "그리고 땅의 모든 짐승과 하늘의 모든 새와, 땅을 기어 다니는 모든 생물—숨 쉬는 모든 것들—에게도 푸른 풀을 음식으로 줄게.” 그러자 정말로 그렇게 되었어요.",
+      "vocabulary": [
+        {
+          "english": "beast / beasts",
+          "meaningKo": "짐승"
+        },
+        {
+          "english": "everything",
+          "meaningKo": "모든 것"
+        },
+        {
+          "english": "breath",
+          "meaningKo": "숨, 호흡"
+        },
+        {
+          "english": "the breath of life",
+          "meaningKo": "생명의 숨"
+        },
+        {
+          "english": "green",
+          "meaningKo": "푸른, 초록색의"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "english": "God saw all that he had made, and it was very good. And there was evening, and there was morning—the sixth day.",
+      "translationKo": "하나님은 자신이 만드신 모든 것을 둘러보셨어요. 정말 정말 좋았답니다. 저녁이 되고, 또 아침이 되었어요. 이렇게 여섯째 날이 지나갔어요.",
+      "vocabulary": [
+        {
+          "english": "had made",
+          "meaningKo": "만들었던"
+        },
+        {
+          "english": "very",
+          "meaningKo": "아주, 매우"
+        },
+        {
+          "english": "sixth",
+          "meaningKo": "여섯째"
+        }
+      ]
+    }
+  ],
+  "storyUnits": [
+    {
+      "id": "before_light",
+      "order": 0,
+      "titleKo": "아무것도 없을 때",
+      "titleEn": "Before the light",
+      "summaryKo": "옛날, 세상이 텅 비어 있던 아주 먼 옛날의 이야기예요.",
+      "narrativeKo": "아주 먼 옛날, 하나님이 하늘과 땅을 만드셨어요. 그런데 땅은 아직 아무 모양도 없이 텅 비어 있었지요. 깊은 물 위에는 캄캄한 어둠만 덮여 있었어요. 그때 하나님의 영이 물 위를 둥둥 떠다니고 계셨답니다.",
+      "narrativeEn": "In the beginning God created the heavens and the earth. Now the earth was formless and empty, and God's Spirit was hovering over the waters.",
+      "verseRange": {
+        "start": 1,
+        "end": 2
+      },
+      "vocabulary": [
+        {
+          "english": "In the beginning",
+          "meaningKo": "태초에, 처음에"
+        },
+        {
+          "english": "God",
+          "meaningKo": "하나님"
+        },
+        {
+          "english": "create",
+          "meaningKo": "만들다"
+        },
+        {
+          "english": "heaven / heavens",
+          "meaningKo": "하늘"
+        },
+        {
+          "english": "earth",
+          "meaningKo": "땅, 지구"
+        },
+        {
+          "english": "Now",
+          "meaningKo": "그런데, 그때"
+        },
+        {
+          "english": "formless",
+          "meaningKo": "모양이 없는"
+        },
+        {
+          "english": "empty",
+          "meaningKo": "비어 있는"
+        },
+        {
+          "english": "darkness",
+          "meaningKo": "어두움"
+        },
+        {
+          "english": "be over something",
+          "meaningKo": "~ 위에 있다, ~을 덮고 있다"
+        },
+        {
+          "english": "surface",
+          "meaningKo": "겉, 위쪽"
+        },
+        {
+          "english": "the deep",
+          "meaningKo": "깊은 물, 깊은 바다"
+        },
+        {
+          "english": "Spirit",
+          "meaningKo": "하나님의 영"
+        },
+        {
+          "english": "hover",
+          "meaningKo": "둥둥 떠다니다"
+        },
+        {
+          "english": "hover over",
+          "meaningKo": "~ 위를 떠다니다"
+        },
+        {
+          "english": "waters",
+          "meaningKo": "물들, 바닷물"
+        }
+      ]
+    },
+    {
+      "id": "day_1",
+      "order": 1,
+      "titleKo": "빛이 생겼어요",
+      "titleEn": "Day 1 — Light",
+      "summaryKo": "첫째 날, 어둠 속에 빛이 생긴 이야기예요.",
+      "narrativeKo": "하나님이 말씀하셨어요. “빛아, 생겨라!” 그러자 정말로 빛이 짠! 하고 생겨났어요. 하나님이 빛을 보시고 “참 좋다!” 하셨어요. 빛과 어둠을 나누시고, 빛은 “낮”, 어둠은 “밤”이라고 부르셨지요. 저녁이 되고 아침이 되니, 첫째 날이 지나갔답니다.",
+      "narrativeEn": "And God said, “Let there be light,” and there was light. God called the light “day,” and the darkness he called “night.”",
+      "verseRange": {
+        "start": 3,
+        "end": 5
+      },
+      "vocabulary": [
+        {
+          "english": "said",
+          "meaningKo": "말했다 (say의 과거형)"
+        },
+        {
+          "english": "Let there be ~",
+          "meaningKo": "~이 생겨라, ~이 있으라"
+        },
+        {
+          "english": "light",
+          "meaningKo": "빛"
+        },
+        {
+          "english": "saw",
+          "meaningKo": "보았다 (see의 과거형)"
+        },
+        {
+          "english": "good",
+          "meaningKo": "좋은"
+        },
+        {
+          "english": "separate",
+          "meaningKo": "나누다"
+        },
+        {
+          "english": "from ~",
+          "meaningKo": "~로부터, ~에서"
+        },
+        {
+          "english": "call",
+          "meaningKo": "부르다, 이름 짓다"
+        },
+        {
+          "english": "day",
+          "meaningKo": "낮 / 날"
+        },
+        {
+          "english": "night",
+          "meaningKo": "밤"
+        },
+        {
+          "english": "evening",
+          "meaningKo": "저녁"
+        },
+        {
+          "english": "morning",
+          "meaningKo": "아침"
+        },
+        {
+          "english": "first",
+          "meaningKo": "첫째, 처음"
+        }
+      ]
+    },
+    {
+      "id": "day_2",
+      "order": 2,
+      "titleKo": "하늘이 생겼어요",
+      "titleEn": "Day 2 — Sky",
+      "summaryKo": "둘째 날, 하늘이 생겨 물이 나뉜 이야기예요.",
+      "narrativeKo": "하나님이 말씀하셨어요. “물과 물 사이에 하늘을 만들어, 위 물과 아래 물을 나누어라.” 그러자 정말로 하늘이 생기고 물이 나뉘었어요. 하나님은 그 하늘을 “하늘”이라 부르셨어요. 저녁이 되고 아침이 되니, 둘째 날이 지나갔답니다.",
+      "narrativeEn": "God made the vault and called it “sky.”",
+      "verseRange": {
+        "start": 6,
+        "end": 8
+      },
+      "vocabulary": [
+        {
+          "english": "vault",
+          "meaningKo": "하늘 지붕 (하늘처럼 둥글게 덮인 것)"
+        },
+        {
+          "english": "between",
+          "meaningKo": "~ 사이에"
+        },
+        {
+          "english": "separate A from B",
+          "meaningKo": "A와 B를 나누다"
+        },
+        {
+          "english": "So",
+          "meaningKo": "그래서"
+        },
+        {
+          "english": "made",
+          "meaningKo": "만들었다 (make의 과거형)"
+        },
+        {
+          "english": "under",
+          "meaningKo": "~ 아래에"
+        },
+        {
+          "english": "above",
+          "meaningKo": "~ 위에"
+        },
+        {
+          "english": "And it was so.",
+          "meaningKo": "그대로 되었다. / 정말 그렇게 되었다."
+        },
+        {
+          "english": "sky",
+          "meaningKo": "하늘"
+        },
+        {
+          "english": "second",
+          "meaningKo": "둘째"
+        }
+      ]
+    },
+    {
+      "id": "day_3",
+      "order": 3,
+      "titleKo": "땅과 바다, 풀과 나무",
+      "titleEn": "Day 3 — Land and plants",
+      "summaryKo": "셋째 날, 마른 땅과 바다, 그리고 푸른 식물이 생긴 이야기예요.",
+      "narrativeKo": "하나님이 말씀하셨어요. “물은 한곳으로 모이고, 마른 땅은 나타나거라.” 그러자 물이 모이고 땅이 드러났어요. 마른 땅은 “육지”, 모인 물은 “바다”라고 부르셨지요. 또 “땅에서 풀과 나무가 종류대로 자라나거라” 하셨고, 정말 그렇게 되었어요. 저녁이 되고 아침이 되니, 셋째 날이 지나갔답니다.",
+      "narrativeEn": "Let the dry ground appear. God called the dry ground “land,” and the gathered waters he called “seas.”",
+      "verseRange": {
+        "start": 9,
+        "end": 13
+      },
+      "vocabulary": [
+        {
+          "english": "gather",
+          "meaningKo": "모으다"
+        },
+        {
+          "english": "be gathered to ~",
+          "meaningKo": "~으로 모이다, 모이게 되다"
+        },
+        {
+          "english": "place",
+          "meaningKo": "장소, 곳"
+        },
+        {
+          "english": "dry",
+          "meaningKo": "마른, 건조한"
+        },
+        {
+          "english": "ground",
+          "meaningKo": "땅"
+        },
+        {
+          "english": "appear",
+          "meaningKo": "나타나다"
+        },
+        {
+          "english": "land",
+          "meaningKo": "뭍, 육지"
+        },
+        {
+          "english": "seas",
+          "meaningKo": "바다들"
+        },
+        {
+          "english": "Then",
+          "meaningKo": "그때, 그리고"
+        },
+        {
+          "english": "produce",
+          "meaningKo": "(식물을) 내다, 자라게 하다"
+        },
+        {
+          "english": "vegetation",
+          "meaningKo": "풀과 나무, 식물들"
+        },
+        {
+          "english": "seed",
+          "meaningKo": "씨"
+        },
+        {
+          "english": "bear",
+          "meaningKo": "(열매·씨를) 맺다"
+        },
+        {
+          "english": "seed-bearing",
+          "meaningKo": "씨를 맺는"
+        },
+        {
+          "english": "plant",
+          "meaningKo": "식물, 풀"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "on something",
+          "meaningKo": "~ 위에, ~에"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "with ~",
+          "meaningKo": "~이 있는, ~와 함께"
+        },
+        {
+          "english": "in ~",
+          "meaningKo": "~ 안에"
+        },
+        {
+          "english": "according to",
+          "meaningKo": "~에 따라, ~대로"
+        },
+        {
+          "english": "their",
+          "meaningKo": "그들의"
+        },
+        {
+          "english": "various",
+          "meaningKo": "여러 가지의"
+        },
+        {
+          "english": "kind / kinds",
+          "meaningKo": "종류"
+        },
+        {
+          "english": "third",
+          "meaningKo": "셋째"
+        }
+      ]
+    },
+    {
+      "id": "day_4",
+      "order": 4,
+      "titleKo": "해, 달, 별",
+      "titleEn": "Day 4 — Sun, moon, and stars",
+      "summaryKo": "넷째 날, 하늘에 해와 달과 별이 생긴 이야기예요.",
+      "narrativeKo": "하나님이 말씀하셨어요. “하늘에 빛들이 생겨 낮과 밤을 나누고, 땅을 비추어라.” 커다란 빛 두 개를 만드셨어요. 더 큰 빛인 해는 낮을, 더 작은 빛인 달은 밤을 다스리게 하셨지요. 반짝이는 별들도 만드셨어요. 저녁이 되고 아침이 되니, 넷째 날이 지나갔답니다.",
+      "narrativeEn": "God made two great lights—the greater light to govern the day and the lesser light to govern the night. He also made the stars.",
+      "verseRange": {
+        "start": 14,
+        "end": 19
+      },
+      "vocabulary": [
+        {
+          "english": "lights",
+          "meaningKo": "빛들 (해·달·별처럼 빛나는 것들)"
+        },
+        {
+          "english": "the vault of the sky",
+          "meaningKo": "하늘"
+        },
+        {
+          "english": "serve as",
+          "meaningKo": "~의 역할을 하다, ~이 되다"
+        },
+        {
+          "english": "sign",
+          "meaningKo": "표, 표시"
+        },
+        {
+          "english": "mark",
+          "meaningKo": "표시하다, 알리다"
+        },
+        {
+          "english": "sacred",
+          "meaningKo": "특별한"
+        },
+        {
+          "english": "time / times",
+          "meaningKo": "때, 시간"
+        },
+        {
+          "english": "year / years",
+          "meaningKo": "해, 년"
+        },
+        {
+          "english": "give",
+          "meaningKo": "주다"
+        },
+        {
+          "english": "give light on ~",
+          "meaningKo": "~을 비추다"
+        },
+        {
+          "english": "two",
+          "meaningKo": "둘, 두"
+        },
+        {
+          "english": "great",
+          "meaningKo": "큰"
+        },
+        {
+          "english": "greater",
+          "meaningKo": "더 큰"
+        },
+        {
+          "english": "govern",
+          "meaningKo": "다스리다"
+        },
+        {
+          "english": "lesser",
+          "meaningKo": "더 작은"
+        },
+        {
+          "english": "also",
+          "meaningKo": "또한"
+        },
+        {
+          "english": "star / stars",
+          "meaningKo": "별"
+        },
+        {
+          "english": "set",
+          "meaningKo": "두다, 놓다"
+        },
+        {
+          "english": "them",
+          "meaningKo": "그것들을"
+        },
+        {
+          "english": "fourth",
+          "meaningKo": "넷째"
+        }
+      ]
+    },
+    {
+      "id": "day_5",
+      "order": 5,
+      "titleKo": "물고기와 새",
+      "titleEn": "Day 5 — Fish and birds",
+      "summaryKo": "다섯째 날, 바다와 하늘에 생명이 가득해진 이야기예요.",
+      "narrativeKo": "하나님이 말씀하셨어요. “물속에 생물이 가득하고, 새들은 하늘을 날아다니게 하여라.” 바다의 큰 생물들과 물속을 헤엄치는 모든 생물, 날개 달린 새들을 종류대로 만드셨어요. “많이 낳아서 불어나라” 하고 축복하셨지요. 저녁이 되고 아침이 되니, 다섯째 날이 지나갔답니다.",
+      "narrativeEn": "Let the water teem with living creatures, and let birds fly above the earth.",
+      "verseRange": {
+        "start": 20,
+        "end": 23
+      },
+      "vocabulary": [
+        {
+          "english": "teem (with)",
+          "meaningKo": "(~으로) 가득하다"
+        },
+        {
+          "english": "living",
+          "meaningKo": "살아있는"
+        },
+        {
+          "english": "creature",
+          "meaningKo": "생물"
+        },
+        {
+          "english": "bird / birds",
+          "meaningKo": "새"
+        },
+        {
+          "english": "fly",
+          "meaningKo": "날다"
+        },
+        {
+          "english": "across",
+          "meaningKo": "~을 가로질러, ~을 지나"
+        },
+        {
+          "english": "every",
+          "meaningKo": "모든"
+        },
+        {
+          "english": "living thing",
+          "meaningKo": "살아있는 것, 생물"
+        },
+        {
+          "english": "which",
+          "meaningKo": "(~하는) 것"
+        },
+        {
+          "english": "move",
+          "meaningKo": "움직이다"
+        },
+        {
+          "english": "move about",
+          "meaningKo": "이리저리 움직이다"
+        },
+        {
+          "english": "wing",
+          "meaningKo": "날개"
+        },
+        {
+          "english": "winged",
+          "meaningKo": "날개가 있는"
+        },
+        {
+          "english": "its",
+          "meaningKo": "그것의"
+        },
+        {
+          "english": "bless",
+          "meaningKo": "축복하다"
+        },
+        {
+          "english": "fruitful",
+          "meaningKo": "열매를 많이 맺는 → 여기서는 ‘많이 새끼를 낳는’"
+        },
+        {
+          "english": "Be fruitful",
+          "meaningKo": "많이 낳아라"
+        },
+        {
+          "english": "increase",
+          "meaningKo": "늘어나다, 불어나다"
+        },
+        {
+          "english": "increase in number",
+          "meaningKo": "수가 늘어나다"
+        },
+        {
+          "english": "number",
+          "meaningKo": "수, 숫자"
+        },
+        {
+          "english": "fill",
+          "meaningKo": "채우다"
+        },
+        {
+          "english": "fifth",
+          "meaningKo": "다섯째"
+        }
+      ]
+    },
+    {
+      "id": "day_6_animals",
+      "order": 6,
+      "titleKo": "땅의 동물들",
+      "titleEn": "Day 6 — Animals",
+      "summaryKo": "여섯째 날, 땅 위에 동물들이 생긴 이야기예요.",
+      "narrativeKo": "하나님이 말씀하셨어요. “땅에서 가축과 들짐승과, 땅을 기어 다니는 생물이 종류대로 생겨나거라.” 정말로 들짐승과 가축과 땅의 모든 생물을 종류대로 만드셨어요. 하나님이 보시니 참 좋았답니다.",
+      "narrativeEn": "Let the land produce living creatures according to their kinds.",
+      "verseRange": {
+        "start": 24,
+        "end": 25
+      },
+      "vocabulary": [
+        {
+          "english": "livestock",
+          "meaningKo": "가축 (소, 양처럼 사람이 기르는 동물)"
+        },
+        {
+          "english": "move along",
+          "meaningKo": "~을 따라 움직이다, 기어 다니다"
+        },
+        {
+          "english": "wild",
+          "meaningKo": "야생의, 들의"
+        },
+        {
+          "english": "wild animal",
+          "meaningKo": "들짐승, 야생 동물"
+        },
+        {
+          "english": "each",
+          "meaningKo": "각각"
+        },
+        {
+          "english": "all",
+          "meaningKo": "모든"
+        }
+      ]
+    },
+    {
+      "id": "day_6_people",
+      "order": 7,
+      "titleKo": "사람을 만드셨어요",
+      "titleEn": "Day 6 — People",
+      "summaryKo": "하나님이 사람을 자신의 모습대로 만드신 이야기예요.",
+      "narrativeKo": "그때 하나님이 말씀하셨어요. “우리 모습을 닮은 사람을 만들자.” 그래서 사람을 하나님의 모습대로 만드셨어요. 남자와 여자로 만드셨답니다.",
+      "narrativeEn": "Let us make mankind in our image, in our likeness.",
+      "verseRange": {
+        "start": 26,
+        "end": 27
+      },
+      "vocabulary": [
+        {
+          "english": "Let us ~",
+          "meaningKo": "우리가 ~하자"
+        },
+        {
+          "english": "mankind",
+          "meaningKo": "인류, 사람"
+        },
+        {
+          "english": "image",
+          "meaningKo": "모습"
+        },
+        {
+          "english": "likeness",
+          "meaningKo": "비슷한 모습"
+        },
+        {
+          "english": "in our image / in our likeness",
+          "meaningKo": "우리의 모습을 따라, 우리와 닮게"
+        },
+        {
+          "english": "so that",
+          "meaningKo": "~하도록, 그래서"
+        },
+        {
+          "english": "may",
+          "meaningKo": "~할 수 있다, ~하게 하다"
+        },
+        {
+          "english": "rule",
+          "meaningKo": "다스리다"
+        },
+        {
+          "english": "rule over",
+          "meaningKo": "~을 다스리다"
+        },
+        {
+          "english": "fish",
+          "meaningKo": "물고기"
+        },
+        {
+          "english": "his own",
+          "meaningKo": "자기 자신의"
+        },
+        {
+          "english": "male",
+          "meaningKo": "남자"
+        },
+        {
+          "english": "female",
+          "meaningKo": "여자"
+        }
+      ]
+    },
+    {
+      "id": "day_6_blessing",
+      "order": 8,
+      "titleKo": "축복과 음식",
+      "titleEn": "Day 6 — Blessing and food",
+      "summaryKo": "사람에게 주신 축복과, 온 세상이 “참 좋다!” 하신 마무리 이야기예요.",
+      "narrativeKo": "하나님은 사람에게 축복하시며 “많이 낳아서 땅을 가득 채우고 다스려라” 하셨어요. 바다의 물고기와 하늘의 새와 땅의 모든 생물을 다스리게 하셨지요. 푸른 풀과 열매는 사람과 동물의 음식이 되게 하셨어요. 하나님은 만드신 모든 것을 보시고 “정말 정말 좋다!” 하셨답니다. 저녁이 되고 아침이 되니, 여섯째 날이 지나갔어요.",
+      "narrativeEn": "Be fruitful and increase in number; fill the earth. God saw all that he had made, and it was very good.",
+      "verseRange": {
+        "start": 28,
+        "end": 31
+      },
+      "vocabulary": [
+        {
+          "english": "said to them",
+          "meaningKo": "그들에게 말했다"
+        },
+        {
+          "english": "subdue",
+          "meaningKo": "다스리다"
+        },
+        {
+          "english": "moves on the ground",
+          "meaningKo": "땅 위를 움직이다"
+        },
+        {
+          "english": "I",
+          "meaningKo": "나"
+        },
+        {
+          "english": "you",
+          "meaningKo": "너희"
+        },
+        {
+          "english": "the face of the earth",
+          "meaningKo": "온 땅 위"
+        },
+        {
+          "english": "whole",
+          "meaningKo": "전체의, 온"
+        },
+        {
+          "english": "yours",
+          "meaningKo": "너희의 것"
+        },
+        {
+          "english": "for ~",
+          "meaningKo": "~을 위해, ~로"
+        },
+        {
+          "english": "for food",
+          "meaningKo": "음식으로"
+        },
+        {
+          "english": "food",
+          "meaningKo": "음식"
+        },
+        {
+          "english": "beast / beasts",
+          "meaningKo": "짐승"
+        },
+        {
+          "english": "everything",
+          "meaningKo": "모든 것"
+        },
+        {
+          "english": "breath",
+          "meaningKo": "숨, 호흡"
+        },
+        {
+          "english": "the breath of life",
+          "meaningKo": "생명의 숨"
+        },
+        {
+          "english": "green",
+          "meaningKo": "푸른, 초록색의"
+        },
+        {
+          "english": "had made",
+          "meaningKo": "만들었던"
+        },
+        {
+          "english": "very",
+          "meaningKo": "아주, 매우"
+        },
+        {
+          "english": "sixth",
+          "meaningKo": "여섯째"
+        }
+      ]
+    }
+  ]
+}

@@ -488,3 +488,133 @@
 ---
 
 *하나님은 이렇게 엿새 동안 온 세상을 만드시고, “참 좋다!” 하고 활짝 웃으셨답니다.*
+
+---
+
+# 스토리 단위
+
+---
+
+## 스토리: 아무것도 없을 때
+<!-- id: before_light -->
+<!-- order: 0 -->
+<!-- verses: 1-2 -->
+<!-- titleEn: Before the light -->
+
+> 옛날, 세상이 텅 비어 있던 아주 먼 옛날의 이야기예요.
+
+**In the beginning God created the heavens and the earth. Now the earth was formless and empty, and God's Spirit was hovering over the waters.**
+
+아주 먼 옛날, 하나님이 하늘과 땅을 만드셨어요. 그런데 땅은 아직 아무 모양도 없이 텅 비어 있었지요. 깊은 물 위에는 캄캄한 어둠만 덮여 있었어요. 그때 하나님의 영이 물 위를 둥둥 떠다니고 계셨답니다.
+
+---
+
+## 스토리: 빛이 생겼어요
+<!-- id: day_1 -->
+<!-- order: 1 -->
+<!-- verses: 3-5 -->
+<!-- titleEn: Day 1 — Light -->
+
+> 첫째 날, 어둠 속에 빛이 생긴 이야기예요.
+
+**And God said, “Let there be light,” and there was light. God called the light “day,” and the darkness he called “night.”**
+
+하나님이 말씀하셨어요. “빛아, 생겨라!” 그러자 정말로 빛이 짠! 하고 생겨났어요. 하나님이 빛을 보시고 “참 좋다!” 하셨어요. 빛과 어둠을 나누시고, 빛은 “낮”, 어둠은 “밤”이라고 부르셨지요. 저녁이 되고 아침이 되니, 첫째 날이 지나갔답니다.
+
+---
+
+## 스토리: 하늘이 생겼어요
+<!-- id: day_2 -->
+<!-- order: 2 -->
+<!-- verses: 6-8 -->
+<!-- titleEn: Day 2 — Sky -->
+
+> 둘째 날, 하늘이 생겨 물이 나뉜 이야기예요.
+
+**God made the vault and called it “sky.”**
+
+하나님이 말씀하셨어요. “물과 물 사이에 하늘을 만들어, 위 물과 아래 물을 나누어라.” 그러자 정말로 하늘이 생기고 물이 나뉘었어요. 하나님은 그 하늘을 “하늘”이라 부르셨어요. 저녁이 되고 아침이 되니, 둘째 날이 지나갔답니다.
+
+---
+
+## 스토리: 땅과 바다, 풀과 나무
+<!-- id: day_3 -->
+<!-- order: 3 -->
+<!-- verses: 9-13 -->
+<!-- titleEn: Day 3 — Land and plants -->
+
+> 셋째 날, 마른 땅과 바다, 그리고 푸른 식물이 생긴 이야기예요.
+
+**Let the dry ground appear. God called the dry ground “land,” and the gathered waters he called “seas.”**
+
+하나님이 말씀하셨어요. “물은 한곳으로 모이고, 마른 땅은 나타나거라.” 그러자 물이 모이고 땅이 드러났어요. 마른 땅은 “육지”, 모인 물은 “바다”라고 부르셨지요. 또 “땅에서 풀과 나무가 종류대로 자라나거라” 하셨고, 정말 그렇게 되었어요. 저녁이 되고 아침이 되니, 셋째 날이 지나갔답니다.
+
+---
+
+## 스토리: 해, 달, 별
+<!-- id: day_4 -->
+<!-- order: 4 -->
+<!-- verses: 14-19 -->
+<!-- titleEn: Day 4 — Sun, moon, and stars -->
+
+> 넷째 날, 하늘에 해와 달과 별이 생긴 이야기예요.
+
+**God made two great lights—the greater light to govern the day and the lesser light to govern the night. He also made the stars.**
+
+하나님이 말씀하셨어요. “하늘에 빛들이 생겨 낮과 밤을 나누고, 땅을 비추어라.” 커다란 빛 두 개를 만드셨어요. 더 큰 빛인 해는 낮을, 더 작은 빛인 달은 밤을 다스리게 하셨지요. 반짝이는 별들도 만드셨어요. 저녁이 되고 아침이 되니, 넷째 날이 지나갔답니다.
+
+---
+
+## 스토리: 물고기와 새
+<!-- id: day_5 -->
+<!-- order: 5 -->
+<!-- verses: 20-23 -->
+<!-- titleEn: Day 5 — Fish and birds -->
+
+> 다섯째 날, 바다와 하늘에 생명이 가득해진 이야기예요.
+
+**Let the water teem with living creatures, and let birds fly above the earth.**
+
+하나님이 말씀하셨어요. “물속에 생물이 가득하고, 새들은 하늘을 날아다니게 하여라.” 바다의 큰 생물들과 물속을 헤엄치는 모든 생물, 날개 달린 새들을 종류대로 만드셨어요. “많이 낳아서 불어나라” 하고 축복하셨지요. 저녁이 되고 아침이 되니, 다섯째 날이 지나갔답니다.
+
+---
+
+## 스토리: 땅의 동물들
+<!-- id: day_6_animals -->
+<!-- order: 6 -->
+<!-- verses: 24-25 -->
+<!-- titleEn: Day 6 — Animals -->
+
+> 여섯째 날, 땅 위에 동물들이 생긴 이야기예요.
+
+**Let the land produce living creatures according to their kinds.**
+
+하나님이 말씀하셨어요. “땅에서 가축과 들짐승과, 땅을 기어 다니는 생물이 종류대로 생겨나거라.” 정말로 들짐승과 가축과 땅의 모든 생물을 종류대로 만드셨어요. 하나님이 보시니 참 좋았답니다.
+
+---
+
+## 스토리: 사람을 만드셨어요
+<!-- id: day_6_people -->
+<!-- order: 7 -->
+<!-- verses: 26-27 -->
+<!-- titleEn: Day 6 — People -->
+
+> 하나님이 사람을 자신의 모습대로 만드신 이야기예요.
+
+**Let us make mankind in our image, in our likeness.**
+
+그때 하나님이 말씀하셨어요. “우리 모습을 닮은 사람을 만들자.” 그래서 사람을 하나님의 모습대로 만드셨어요. 남자와 여자로 만드셨답니다.
+
+---
+
+## 스토리: 축복과 음식
+<!-- id: day_6_blessing -->
+<!-- order: 8 -->
+<!-- verses: 28-31 -->
+<!-- titleEn: Day 6 — Blessing and food -->
+
+> 사람에게 주신 축복과, 온 세상이 “참 좋다!” 하신 마무리 이야기예요.
+
+**Be fruitful and increase in number; fill the earth. God saw all that he had made, and it was very good.**
+
+하나님은 사람에게 축복하시며 “많이 낳아서 땅을 가득 채우고 다스려라” 하셨어요. 바다의 물고기와 하늘의 새와 땅의 모든 생물을 다스리게 하셨지요. 푸른 풀과 열매는 사람과 동물의 음식이 되게 하셨어요. 하나님은 만드신 모든 것을 보시고 “정말 정말 좋다!” 하셨답니다. 저녁이 되고 아침이 되니, 여섯째 날이 지나갔어요.

@@ -747,9 +747,13 @@ MaterialApp(
 
 ## 성경 콘텐츠 로딩 전략
 
-- `asset/{book}/{book}_{chapter}.md`는 저장소 루트 콘텐츠 소스다. 앱에서 쓰려면 `app/assets/bible/`로 **빌드 시 복사**하거나 심볼릭 링크한다 (직접 `../../asset/`를 Flutter asset으로 참조할 수 없다 — Flutter asset은 프로젝트 루트 하위만 허용).
-- `data/datasource/chapter_local_datasource.dart`에서 `rootBundle.loadString()`으로 md를 읽고, `markdown` 패키지로 파싱해 `## {n}절` 단위를 `Verse` 엔티티로 변환한다.
-- 새 장을 추가할 때마다 md 작성(루트 `CLAUDE.md` 규칙) → `assets/bible/`로 동기화 → `pubspec.yaml` assets 갱신, 순서를 지킨다.
+- **작성**: `asset/md/{book}/{book}_{chapter}.md` (루트 `CLAUDE.md` 규칙)
+- **앱 데이터**: `app/assets/bible/{book}/chapter_{n}.json` — 앱·API·다운로드가 **동일 JSON 스키마** 사용 ([`docs/content-format.md`](../../docs/content-format.md))
+- **동기화**: `dart run tool/md_to_chapter_json.dart asset/md/genesis/genesis_1.md app/assets/bible/genesis/chapter_1.json`
+- **목록**: `app/assets/bible/catalog.json` — 번들된 장 ID·revision·assetPath (미래 REST catalog와 동일 형식)
+- `data/datasource/chapter_local_datasource.dart`는 `rootBundle.loadString()` + **`jsonDecode`** 로 Chapter 엔티티 deserialize (md 파서 사용 안 함)
+- **미래**: `ContentRepository`가 Bundled / Cached(documents) / Remote(REST) 소스를 revision 비교로 선택
+- 새 장 추가: md 작성 → json 변환 → `catalog.json` 갱신 → `pubspec.yaml` assets 확인
 
 ---
 

@@ -1,0 +1,44 @@
+{
+  "common": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "comingSoon": "Coming soon",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "feature": {
+    "bookJourney": {
+      "title": "Bible Story Journey",
+      "subtitle": "Follow the stepping stones"
+    },
+    "bookHub": {
+      "title": "How shall we read?",
+      "verseModeTitle": "Verse by verse",
+      "verseModeSubtitle": "One verse at a time",
+      "storyModeTitle": "Story reading",
+      "storyModeSubtitle": "Like a storybook",
+      "comingSoonMessage": "This reading mode is coming soon"
+    },
+    "reader": {
+      "verseLabel": "Verse {}",
+      "wordsTitle": "Words in this story",
+      "noNewWords": "No new words — you've seen these before.",
+      "verseProgress": "Verse {} / {}",
+      "storyProgress": "Story {} / {}"
+    },
+    "audio": {
+      "localeKo": "Korean",
+      "localeEn": "English",
+      "record": "Record",
+      "play": "Play",
+      "pause": "Pause",
+      "stopRecord": "Stop",
+      "holdToRerecord": "Hold to re-record",
+      "permissionDenied": "Microphone permission is required."
+    }
+  }
+}

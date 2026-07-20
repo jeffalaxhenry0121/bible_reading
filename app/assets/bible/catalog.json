@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "bundledRevision": 2,
+  "chapters": [
+    {
+      "id": "genesis_1",
+      "bookId": "genesis",
+      "chapter": 1,
+      "revision": 2,
+      "assetPath": "assets/bible/genesis/chapter_1.json"
+    }
+  ]
+}

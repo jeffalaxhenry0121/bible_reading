@@ -109,6 +109,10 @@
           "meaningKo": "작은 나무, 덤불"
         },
         {
+          "english": "yet",
+          "meaningKo": "아직"
+        },
+        {
           "english": "spring up",
           "meaningKo": "돋아나다, 자라나다"
         },
@@ -150,6 +154,10 @@
       "english": "Then the Lord God formed a man from the dust of the ground and breathed into his nostrils the breath of life, and the man became a living being.",
       "translationKo": "그때 하나님은 땅의 흙으로 사람을 빚으셨어요. 그리고 그 코에 생명의 숨을 불어넣으셨지요. 그러자 사람이 살아있는 생명이 되었답니다.",
       "vocabulary": [
+        {
+          "english": "man",
+          "meaningKo": "남자, 사람"
+        },
         {
           "english": "form",
           "meaningKo": "빚다, 만들다"
@@ -252,6 +260,10 @@
           "meaningKo": "~로 나뉘다"
         },
         {
+          "english": "four",
+          "meaningKo": "넷"
+        },
+        {
           "english": "headwater",
           "meaningKo": "물줄기, 강의 근원"
         }
@@ -267,6 +279,10 @@
           "meaningKo": "이름"
         },
         {
+          "english": "Pishon",
+          "meaningKo": "비손 (강 이름)"
+        },
+        {
           "english": "wind through",
           "meaningKo": "굽이굽이 흐르다"
         },
@@ -277,6 +293,10 @@
         {
           "english": "land",
           "meaningKo": "땅, 지역"
+        },
+        {
+          "english": "Havilah",
+          "meaningKo": "하윌라 (땅 이름)"
         },
         {
           "english": "gold",
@@ -307,6 +327,14 @@
         {
           "english": "second",
           "meaningKo": "둘째"
+        },
+        {
+          "english": "Gihon",
+          "meaningKo": "기혼 (강 이름)"
+        },
+        {
+          "english": "Cush",
+          "meaningKo": "구스 (땅 이름)"
         }
       ]
     },
@@ -320,12 +348,28 @@
           "meaningKo": "셋째"
         },
         {
+          "english": "Tigris",
+          "meaningKo": "티그리스 (강 이름)"
+        },
+        {
           "english": "run along",
           "meaningKo": "~을 따라 흐르다"
         },
         {
+          "english": "side",
+          "meaningKo": "쪽, 편"
+        },
+        {
+          "english": "Ashur",
+          "meaningKo": "아시리아 (땅 이름)"
+        },
+        {
           "english": "fourth",
           "meaningKo": "넷째"
+        },
+        {
+          "english": "Euphrates",
+          "meaningKo": "유프라테스 (강 이름)"
         }
       ]
     },
@@ -356,6 +400,10 @@
         {
           "english": "be free to ~",
           "meaningKo": "마음껏 ~해도 되다"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
         },
         {
           "english": "any",
@@ -473,6 +521,10 @@
           "meaningKo": "깊이 잠들다"
         },
         {
+          "english": "while",
+          "meaningKo": "~하는 동안"
+        },
+        {
           "english": "rib",
           "meaningKo": "갈빗대"
         },
@@ -530,12 +582,24 @@
           "meaningKo": "떠나다"
         },
         {
+          "english": "father",
+          "meaningKo": "아버지"
+        },
+        {
+          "english": "mother",
+          "meaningKo": "어머니"
+        },
+        {
           "english": "be united to ~",
           "meaningKo": "~와 하나가 되다"
         },
         {
           "english": "wife",
           "meaningKo": "아내"
+        },
+        {
+          "english": "become",
+          "meaningKo": "~이 되다"
         },
         {
           "english": "one flesh",
@@ -657,6 +721,10 @@
           "meaningKo": "작은 나무, 덤불"
         },
         {
+          "english": "yet",
+          "meaningKo": "아직"
+        },
+        {
           "english": "spring up",
           "meaningKo": "돋아나다, 자라나다"
         },
@@ -683,6 +751,10 @@
         {
           "english": "whole surface",
           "meaningKo": "온 표면, 온 땅"
+        },
+        {
+          "english": "man",
+          "meaningKo": "남자, 사람"
         },
         {
           "english": "form",
@@ -780,12 +852,20 @@
           "meaningKo": "~로 나뉘다"
         },
         {
+          "english": "four",
+          "meaningKo": "넷"
+        },
+        {
           "english": "headwater",
           "meaningKo": "물줄기, 강의 근원"
         },
         {
           "english": "name",
           "meaningKo": "이름"
+        },
+        {
+          "english": "Pishon",
+          "meaningKo": "비손 (강 이름)"
         },
         {
           "english": "wind through",
@@ -798,6 +878,10 @@
         {
           "english": "land",
           "meaningKo": "땅, 지역"
+        },
+        {
+          "english": "Havilah",
+          "meaningKo": "하윌라 (땅 이름)"
         },
         {
           "english": "gold",
@@ -816,16 +900,40 @@
           "meaningKo": "둘째"
         },
         {
+          "english": "Gihon",
+          "meaningKo": "기혼 (강 이름)"
+        },
+        {
+          "english": "Cush",
+          "meaningKo": "구스 (땅 이름)"
+        },
+        {
           "english": "third",
           "meaningKo": "셋째"
+        },
+        {
+          "english": "Tigris",
+          "meaningKo": "티그리스 (강 이름)"
         },
         {
           "english": "run along",
           "meaningKo": "~을 따라 흐르다"
         },
         {
+          "english": "side",
+          "meaningKo": "쪽, 편"
+        },
+        {
+          "english": "Ashur",
+          "meaningKo": "아시리아 (땅 이름)"
+        },
+        {
           "english": "fourth",
           "meaningKo": "넷째"
+        },
+        {
+          "english": "Euphrates",
+          "meaningKo": "유프라테스 (강 이름)"
         }
       ]
     },
@@ -857,6 +965,10 @@
         {
           "english": "be free to ~",
           "meaningKo": "마음껏 ~해도 되다"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
         },
         {
           "english": "any",
@@ -969,6 +1081,10 @@
           "meaningKo": "깊이 잠들다"
         },
         {
+          "english": "while",
+          "meaningKo": "~하는 동안"
+        },
+        {
           "english": "rib",
           "meaningKo": "갈빗대"
         },
@@ -1005,12 +1121,24 @@
           "meaningKo": "떠나다"
         },
         {
+          "english": "father",
+          "meaningKo": "아버지"
+        },
+        {
+          "english": "mother",
+          "meaningKo": "어머니"
+        },
+        {
           "english": "be united to ~",
           "meaningKo": "~와 하나가 되다"
         },
         {
           "english": "wife",
           "meaningKo": "아내"
+        },
+        {
+          "english": "become",
+          "meaningKo": "~이 되다"
         },
         {
           "english": "one flesh",

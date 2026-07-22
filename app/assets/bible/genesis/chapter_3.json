@@ -1,0 +1,850 @@
+{
+  "schemaVersion": 2,
+  "id": "genesis_3",
+  "bookId": "genesis",
+  "chapter": 3,
+  "revision": 2,
+  "title": {
+    "en": "Genesis 3",
+    "ko": "창세기 3장"
+  },
+  "summaryKo": "아담과 하와가 뱀의 꾐에 넘어가 하나님의 말씀을 어기고 선악과를 따 먹은 이야기예요. 그 뒤로 사람에게 힘든 일과 아픔이 찾아오게 되었답니다.",
+  "closingKo": "하나님은 죄를 지은 아담과 하와를 에덴동산에서 내보내셨어요. 하지만 그들에게 옷을 만들어 입혀 주시며 끝까지 돌보아 주셨답니다.",
+  "verses": [
+    {
+      "number": 1,
+      "english": "Now the serpent was more crafty than any of the wild animals the Lord God had made. He said to the woman, \"Did God really say, 'You must not eat from any tree in the garden'?\"",
+      "translationKo": "뱀은 하나님이 만드신 어떤 들짐승보다도 꾀가 많았어요. 뱀이 여자에게 말했어요. “하나님이 정말 ‘동산에 있는 나무 열매를 하나도 먹으면 안 된다’고 하셨니?”",
+      "vocabulary": [
+        {
+          "english": "serpent",
+          "meaningKo": "뱀"
+        },
+        {
+          "english": "crafty",
+          "meaningKo": "꾀가 많은, 교활한"
+        },
+        {
+          "english": "any of ~",
+          "meaningKo": "~ 중 어느 것도"
+        },
+        {
+          "english": "really",
+          "meaningKo": "정말로"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "english": "The woman said to the serpent, \"We may eat fruit from the trees in the garden,",
+      "translationKo": "여자가 뱀에게 말했어요. “우리는 동산에 있는 나무 열매를 먹어도 돼.",
+      "vocabulary": []
+    },
+    {
+      "number": 3,
+      "english": "but God did say, 'You must not eat fruit from the tree that is in the middle of the garden, and you must not touch it, or you will die.' \"",
+      "translationKo": "하지만 하나님이 말씀하셨어. ‘동산 한가운데 있는 나무 열매만은 먹으면 안 돼. 만지지도 마. 그러면 죽게 될 거야.’”",
+      "vocabulary": [
+        {
+          "english": "touch",
+          "meaningKo": "만지다"
+        },
+        {
+          "english": "or",
+          "meaningKo": "그러지 않으면"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "english": "\"You will not certainly die,\" the serpent said to the woman.",
+      "translationKo": "뱀이 여자에게 말했어요. “너희는 절대 죽지 않아.",
+      "vocabulary": []
+    },
+    {
+      "number": 5,
+      "english": "\"For God knows that when you eat from it your eyes will be opened, and you will be like God, knowing good and evil.\"",
+      "translationKo": "하나님은 아시거든. 너희가 그 열매를 먹는 순간 눈이 밝아져서, 하나님처럼 선과 악을 알게 될 거야.”",
+      "vocabulary": [
+        {
+          "english": "knows that ~",
+          "meaningKo": "~라는 것을 안다"
+        },
+        {
+          "english": "eyes will be opened",
+          "meaningKo": "눈이 밝아지다, 눈이 뜨이다"
+        },
+        {
+          "english": "be like ~",
+          "meaningKo": "~처럼 되다"
+        },
+        {
+          "english": "knowing good and evil",
+          "meaningKo": "선과 악을 아는 것"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "english": "When the woman saw that the fruit of the tree was good for food and pleasing to the eye, and also desirable for gaining wisdom, she took some and ate it. She also gave some to her husband, who was with her, and he ate it.",
+      "translationKo": "여자가 보니 그 나무 열매는 먹음직스럽고 보기에도 좋았어요. 게다가 지혜롭게 해 줄 것 같아 탐이 났지요. 그래서 여자는 열매를 따서 먹었어요. 그리고 함께 있던 남편에게도 주었더니, 아담도 먹었답니다.",
+      "vocabulary": [
+        {
+          "english": "desirable",
+          "meaningKo": "탐나는, 갖고 싶은"
+        },
+        {
+          "english": "gain wisdom",
+          "meaningKo": "지혜를 얻다"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "english": "Then the eyes of both of them were opened, and they realized they were naked; so they sewed fig leaves together and made coverings for themselves.",
+      "translationKo": "그러자 두 사람의 눈이 밝아져서, 자기들이 벗은 몸이라는 것을 알게 되었어요. 그래서 무화과나무 잎을 엮어 몸을 가렸답니다.",
+      "vocabulary": [
+        {
+          "english": "realize",
+          "meaningKo": "깨닫다, 알게 되다"
+        },
+        {
+          "english": "sew ~ together",
+          "meaningKo": "~을 엮다, 꿰매다"
+        },
+        {
+          "english": "fig leaf",
+          "meaningKo": "무화과 잎"
+        },
+        {
+          "english": "covering",
+          "meaningKo": "가리개, 옷"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "english": "Then the man and his wife heard the sound of the Lord God as he was walking in the garden in the cool of the day, and they hid from the Lord God among the trees of the garden.",
+      "translationKo": "그날 저녁, 아담과 아내는 하나님이 동산을 거니시는 소리를 들었어요. 그래서 나무들 사이에 숨었답니다.",
+      "vocabulary": [
+        {
+          "english": "sound",
+          "meaningKo": "소리"
+        },
+        {
+          "english": "walk",
+          "meaningKo": "거닐다, 걷다"
+        },
+        {
+          "english": "in the cool of the day",
+          "meaningKo": "날이 서늘할 때, 저녁 무렵"
+        },
+        {
+          "english": "hide",
+          "meaningKo": "숨다"
+        },
+        {
+          "english": "among",
+          "meaningKo": "~ 사이에"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "english": "But the Lord God called to the man, \"Where are you?\"",
+      "translationKo": "하지만 하나님이 아담을 부르셨어요. “너 어디 있느냐?”",
+      "vocabulary": [
+        {
+          "english": "call to ~",
+          "meaningKo": "~을 부르다"
+        },
+        {
+          "english": "where",
+          "meaningKo": "어디"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "english": "He answered, \"I heard you in the garden, and I was afraid because I was naked; so I hid.\"",
+      "translationKo": "아담이 대답했어요. “동산에서 하나님 소리를 듣고 무서워서 숨었어요. 제가 벗었으니까요.”",
+      "vocabulary": [
+        {
+          "english": "answer",
+          "meaningKo": "대답하다"
+        },
+        {
+          "english": "afraid",
+          "meaningKo": "무서운, 두려운"
+        },
+        {
+          "english": "hear",
+          "meaningKo": "듣다"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "english": "And he said, \"Who told you that you were naked? Have you eaten from the tree that I commanded you not to eat from?\"",
+      "translationKo": "하나님이 말씀하셨어요. “네가 벗었다고 누가 말해 주었느냐? 내가 먹지 말라고 한 나무 열매를 먹었구나?”",
+      "vocabulary": [
+        {
+          "english": "tell",
+          "meaningKo": "말해 주다"
+        },
+        {
+          "english": "command ~ not to",
+          "meaningKo": "~하지 말라고 명령하다"
+        },
+        {
+          "english": "eaten",
+          "meaningKo": "먹었다 (eat의 과거분사)"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "english": "The man said, \"The woman you put here with me—she gave me some fruit from the tree, and I ate it.\"",
+      "translationKo": "아담이 말했어요. “하나님이 저와 함께 있게 해 주신 여자가 그 나무 열매를 줘서, 제가 먹었어요.”",
+      "vocabulary": [
+        {
+          "english": "put here with ~",
+          "meaningKo": "~와 함께 있게 하다"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "english": "Then the Lord God said to the woman, \"What is this you have done?\" The woman said, \"The serpent deceived me, and I ate.\"",
+      "translationKo": "하나님이 여자에게 물으셨어요. “네가 무슨 일을 한 거니?” 여자가 말했어요. “뱀이 저를 속였어요. 그래서 제가 먹었어요.”",
+      "vocabulary": [
+        {
+          "english": "ask",
+          "meaningKo": "묻다"
+        },
+        {
+          "english": "deceive",
+          "meaningKo": "속이다"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "english": "So the Lord God said to the serpent, \"Because you have done this, Cursed are you above all livestock and all wild animals! You will crawl on your belly and you will eat dust all the days of your life.",
+      "translationKo": "하나님이 뱀에게 말씀하셨어요. “네가 이런 일을 했으니, 모든 가축과 들짐승 중에서 네가 가장 저주받을 것이다. 너는 배로 기어 다니고, 살아있는 동안 평생 흙을 먹게 될 것이다.",
+      "vocabulary": [
+        {
+          "english": "curse",
+          "meaningKo": "저주하다"
+        },
+        {
+          "english": "crawl",
+          "meaningKo": "기어 다니다"
+        },
+        {
+          "english": "belly",
+          "meaningKo": "배"
+        },
+        {
+          "english": "all the days of your life",
+          "meaningKo": "살아있는 동안, 평생"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "english": "And I will put enmity between you and the woman, and between your offspring and hers; he will crush your head, and you will strike his heel.\"",
+      "translationKo": "내가 너와 여자 사이에, 네 자손과 여자의 자손 사이에 서로 원수가 되게 하겠다. 여자의 자손은 네 머리를 밟아 부수고, 너는 그의 발꿈치를 물 것이다.”",
+      "vocabulary": [
+        {
+          "english": "enmity",
+          "meaningKo": "원수 관계, 미움"
+        },
+        {
+          "english": "offspring",
+          "meaningKo": "자손"
+        },
+        {
+          "english": "crush",
+          "meaningKo": "밟아 부수다, 짓밟다"
+        },
+        {
+          "english": "head",
+          "meaningKo": "머리"
+        },
+        {
+          "english": "strike",
+          "meaningKo": "치다, 물다"
+        },
+        {
+          "english": "heel",
+          "meaningKo": "발꿈치"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "english": "To the woman he said, \"I will make your pains in childbearing very severe; with painful labor you will give birth to children. Your desire will be for your husband, and he will rule over you.\"",
+      "translationKo": "하나님이 여자에게 말씀하셨어요. “내가 네게 아기를 낳는 고통을 아주 크게 하겠다. 아플 아이를 낳게 될 것이다. 너는 남편을 원하겠지만, 남편이 너를 다스릴 것이다.”",
+      "vocabulary": [
+        {
+          "english": "pain",
+          "meaningKo": "고통"
+        },
+        {
+          "english": "childbearing",
+          "meaningKo": "아이 낳음, 출산"
+        },
+        {
+          "english": "severe",
+          "meaningKo": "심한, 큰"
+        },
+        {
+          "english": "labor",
+          "meaningKo": "진통, 산고"
+        },
+        {
+          "english": "give birth to",
+          "meaningKo": "낳다"
+        },
+        {
+          "english": "children",
+          "meaningKo": "아이들"
+        },
+        {
+          "english": "desire",
+          "meaningKo": "바라다, 원하다"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "english": "To Adam he said, \"Because you listened to your wife and ate fruit from the tree about which I commanded you, 'You must not eat from it,' Cursed is the ground because of you; through painful toil you will eat food from it all the days of your life.",
+      "translationKo": "하나님이 아담에게 말씀하셨어요. “네가 아내의 말을 듣고, 먹지 말라고 한 나무 열매를 먹었으니, 너 때문에 땅이 저주를 받을 것이다. 너는 평생 힘들게 일해야 땅에서 먹을 것을 얻게 될 것이다.",
+      "vocabulary": [
+        {
+          "english": "listen to ~",
+          "meaningKo": "~의 말을 듣다"
+        },
+        {
+          "english": "because of ~",
+          "meaningKo": "~ 때문에"
+        },
+        {
+          "english": "painful toil",
+          "meaningKo": "힘든 수고, 고된 일"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "english": "It will produce thorns and thistles for you, and you will eat the plants of the field.",
+      "translationKo": "땅은 네게 가시덤불과 엉겅퀴를 내고, 너는 들에서 자란 풀을 먹게 될 것이다.",
+      "vocabulary": [
+        {
+          "english": "thorn",
+          "meaningKo": "가시"
+        },
+        {
+          "english": "thistle",
+          "meaningKo": "엉겅퀴"
+        },
+        {
+          "english": "field",
+          "meaningKo": "들, 밭"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "english": "By the sweat of your brow you will eat your food until you return to the ground, since from it you were taken; for dust you are and to dust you will return.\"",
+      "translationKo": "이마에 땀을 흘려야 먹을 것을 얻고, 결국 너는 흙으로 돌아갈 것이다. 너는 흙에서 나왔으니, 흙으로 돌아가게 될 것이다.”",
+      "vocabulary": [
+        {
+          "english": "sweat of your brow",
+          "meaningKo": "이마의 땀, 애쓴 수고"
+        },
+        {
+          "english": "return to ~",
+          "meaningKo": "~로 돌아가다"
+        },
+        {
+          "english": "since",
+          "meaningKo": "~이므로"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "english": "Adam named his wife Eve, because she would become the mother of all the living.",
+      "translationKo": "아담은 아내의 이름을 하와라고 지었어요. 하와가 앞으로 태어날 모든 사람의 어머니가 될 것이기 때문이에요.",
+      "vocabulary": [
+        {
+          "english": "Eve",
+          "meaningKo": "하와"
+        },
+        {
+          "english": "the living",
+          "meaningKo": "살아있는 사람들, 생명 있는 존재들"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "english": "The Lord God made garments of skin for Adam and his wife and clothed them.",
+      "translationKo": "하나님은 아담과 아내에게 가죽옷을 만들어 입혀 주셨어요.",
+      "vocabulary": [
+        {
+          "english": "garment",
+          "meaningKo": "옷"
+        },
+        {
+          "english": "skin",
+          "meaningKo": "가죽"
+        },
+        {
+          "english": "clothe",
+          "meaningKo": "옷을 입히다"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "english": "And the Lord God said, \"The man has now become like one of us, knowing good and evil. He must not be allowed to reach out his hand and take also from the tree of life and eat, and live forever.\"",
+      "translationKo": "하나님이 말씀하셨어요. “이제 사람이 우리 중 하나처럼 선과 악을 알게 되었다. 이제 사람이 손을 뻗어 생명나무의 열매까지 따 먹고 영원히 살게 해서는 안 된다.”",
+      "vocabulary": [
+        {
+          "english": "one of us",
+          "meaningKo": "우리 중 하나"
+        },
+        {
+          "english": "reach out",
+          "meaningKo": "손을 뻗다"
+        },
+        {
+          "english": "hand",
+          "meaningKo": "손"
+        },
+        {
+          "english": "forever",
+          "meaningKo": "영원히"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "english": "So the Lord God banished him from the Garden of Eden to work the ground from which he had been taken.",
+      "translationKo": "그래서 하나님은 아담을 에덴동산에서 내보내셨어요. 아담은 자기가 나온 그 땅을 일구며 살게 되었답니다.",
+      "vocabulary": [
+        {
+          "english": "banish",
+          "meaningKo": "내보내다, 쫓아내다"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "english": "After he drove the man out, he placed on the east side of the Garden of Eden cherubim and a flaming sword flashing back and forth to guard the way to the tree of life.",
+      "translationKo": "하나님은 아담을 쫓아내신 뒤, 에덴동산 동쪽에 그룹 천사들과 사방으로 번쩍이는 불칼을 두어, 생명나무로 가는 길을 지키게 하셨어요.",
+      "vocabulary": [
+        {
+          "english": "drive out",
+          "meaningKo": "쫓아내다"
+        },
+        {
+          "english": "cherubim",
+          "meaningKo": "그룹 천사들"
+        },
+        {
+          "english": "flaming sword",
+          "meaningKo": "불타는 칼, 불칼"
+        },
+        {
+          "english": "flash back and forth",
+          "meaningKo": "번쩍이며 움직이다"
+        },
+        {
+          "english": "guard",
+          "meaningKo": "지키다"
+        },
+        {
+          "english": "the way to ~",
+          "meaningKo": "~로 가는 길"
+        }
+      ]
+    }
+  ],
+  "storyUnits": [
+    {
+      "id": "serpents_question",
+      "order": 0,
+      "titleKo": "뱀의 거짓말",
+      "titleEn": "The serpent's lie",
+      "summaryKo": "뱀이 여자에게 다가와 하나님의 말씀을 의심하게 만든 이야기예요.",
+      "narrativeKo": "뱀은 하나님이 만드신 어떤 동물보다도 꾀가 많았어요. 뱀이 여자에게 다가와 물었어요. “하나님이 정말 나무 열매를 먹으면 안 된다고 하셨니?” 여자가 대답했어요. “딱 한 나무만 빼고는 먹어도 돼. 그 열매를 먹으면 죽는다고 하셨거든.” 그러자 뱀이 말했어요. “절대 죽지 않아. 오히려 눈이 밝아져서 하나님처럼 될 거야.”",
+      "narrativeEn": "Did God really say, 'You must not eat from any tree in the garden'?",
+      "verseRange": {
+        "start": 1,
+        "end": 5
+      },
+      "vocabulary": [
+        {
+          "english": "serpent",
+          "meaningKo": "뱀"
+        },
+        {
+          "english": "crafty",
+          "meaningKo": "꾀가 많은, 교활한"
+        },
+        {
+          "english": "any of ~",
+          "meaningKo": "~ 중 어느 것도"
+        },
+        {
+          "english": "really",
+          "meaningKo": "정말로"
+        },
+        {
+          "english": "touch",
+          "meaningKo": "만지다"
+        },
+        {
+          "english": "or",
+          "meaningKo": "그러지 않으면"
+        },
+        {
+          "english": "knows that ~",
+          "meaningKo": "~라는 것을 안다"
+        },
+        {
+          "english": "eyes will be opened",
+          "meaningKo": "눈이 밝아지다, 눈이 뜨이다"
+        },
+        {
+          "english": "be like ~",
+          "meaningKo": "~처럼 되다"
+        },
+        {
+          "english": "knowing good and evil",
+          "meaningKo": "선과 악을 아는 것"
+        }
+      ]
+    },
+    {
+      "id": "first_sin",
+      "order": 1,
+      "titleKo": "선악과를 먹었어요",
+      "titleEn": "Eating the fruit",
+      "summaryKo": "여자와 아담이 하나님의 말씀을 어기고 열매를 먹은 이야기예요.",
+      "narrativeKo": "여자가 보니 그 열매는 먹음직스럽고 탐이 났어요. 그래서 열매를 따서 먹고, 아담에게도 주었어요. 아담도 먹었답니다. 그러자 두 사람은 자기들이 벗은 몸이라는 걸 알게 되었어요. 부끄러워서 무화과 잎으로 몸을 가렸지요.",
+      "narrativeEn": "She took some and ate it. She also gave some to her husband, and he ate it.",
+      "verseRange": {
+        "start": 6,
+        "end": 7
+      },
+      "vocabulary": [
+        {
+          "english": "desirable",
+          "meaningKo": "탐나는, 갖고 싶은"
+        },
+        {
+          "english": "gain wisdom",
+          "meaningKo": "지혜를 얻다"
+        },
+        {
+          "english": "realize",
+          "meaningKo": "깨닫다, 알게 되다"
+        },
+        {
+          "english": "sew ~ together",
+          "meaningKo": "~을 엮다, 꿰매다"
+        },
+        {
+          "english": "fig leaf",
+          "meaningKo": "무화과 잎"
+        },
+        {
+          "english": "covering",
+          "meaningKo": "가리개, 옷"
+        }
+      ]
+    },
+    {
+      "id": "hiding_from_god",
+      "order": 2,
+      "titleKo": "숨어버린 아담과 하와",
+      "titleEn": "Hiding from God",
+      "summaryKo": "하나님을 피해 숨은 아담과 하와에게 하나님이 찾아오신 이야기예요.",
+      "narrativeKo": "저녁이 되자, 하나님이 동산을 거니시는 소리가 들렸어요. 아담과 아내는 무서워서 나무 사이에 숨었지요. 하나님이 부르셨어요. “너 어디 있느냐?” 아담이 대답했어요. “벗었으니까 무서워서 숨었어요.” 하나님이 물으셨어요. “먹지 말라던 열매를 먹었구나?” 아담은 여자 탓을, 여자는 뱀 탓을 했답니다.",
+      "narrativeEn": "The Lord God called to the man, \"Where are you?\"",
+      "verseRange": {
+        "start": 8,
+        "end": 13
+      },
+      "vocabulary": [
+        {
+          "english": "sound",
+          "meaningKo": "소리"
+        },
+        {
+          "english": "walk",
+          "meaningKo": "거닐다, 걷다"
+        },
+        {
+          "english": "in the cool of the day",
+          "meaningKo": "날이 서늘할 때, 저녁 무렵"
+        },
+        {
+          "english": "hide",
+          "meaningKo": "숨다"
+        },
+        {
+          "english": "among",
+          "meaningKo": "~ 사이에"
+        },
+        {
+          "english": "call to ~",
+          "meaningKo": "~을 부르다"
+        },
+        {
+          "english": "where",
+          "meaningKo": "어디"
+        },
+        {
+          "english": "answer",
+          "meaningKo": "대답하다"
+        },
+        {
+          "english": "afraid",
+          "meaningKo": "무서운, 두려운"
+        },
+        {
+          "english": "hear",
+          "meaningKo": "듣다"
+        },
+        {
+          "english": "tell",
+          "meaningKo": "말해 주다"
+        },
+        {
+          "english": "command ~ not to",
+          "meaningKo": "~하지 말라고 명령하다"
+        },
+        {
+          "english": "eaten",
+          "meaningKo": "먹었다 (eat의 과거분사)"
+        },
+        {
+          "english": "put here with ~",
+          "meaningKo": "~와 함께 있게 하다"
+        },
+        {
+          "english": "ask",
+          "meaningKo": "묻다"
+        },
+        {
+          "english": "deceive",
+          "meaningKo": "속이다"
+        }
+      ]
+    },
+    {
+      "id": "the_curses",
+      "order": 3,
+      "titleKo": "세 가지 저주",
+      "titleEn": "Three curses",
+      "summaryKo": "하나님이 뱀과 여자와 아담에게 각각 말씀하신 이야기예요.",
+      "narrativeKo": "하나님은 뱀에게 말씀하셨어요. “너는 배로 기어 다니며 평생 흙을 먹게 될 것이다.” 여자에게는 “아이를 낳을 때 아주 힘들게 될 것이다” 하셨어요. 아담에게는 “네 때문에 땅이 저주를 받아, 너는 평생 힘들게 일해야 먹을 것을 얻게 될 것이다” 하셨답니다.",
+      "narrativeEn": "Cursed are you above all livestock... I will make your pains in childbearing very severe... Cursed is the ground because of you.",
+      "verseRange": {
+        "start": 14,
+        "end": 19
+      },
+      "vocabulary": [
+        {
+          "english": "curse",
+          "meaningKo": "저주하다"
+        },
+        {
+          "english": "crawl",
+          "meaningKo": "기어 다니다"
+        },
+        {
+          "english": "belly",
+          "meaningKo": "배"
+        },
+        {
+          "english": "all the days of your life",
+          "meaningKo": "살아있는 동안, 평생"
+        },
+        {
+          "english": "enmity",
+          "meaningKo": "원수 관계, 미움"
+        },
+        {
+          "english": "offspring",
+          "meaningKo": "자손"
+        },
+        {
+          "english": "crush",
+          "meaningKo": "밟아 부수다, 짓밟다"
+        },
+        {
+          "english": "head",
+          "meaningKo": "머리"
+        },
+        {
+          "english": "strike",
+          "meaningKo": "치다, 물다"
+        },
+        {
+          "english": "heel",
+          "meaningKo": "발꿈치"
+        },
+        {
+          "english": "pain",
+          "meaningKo": "고통"
+        },
+        {
+          "english": "childbearing",
+          "meaningKo": "아이 낳음, 출산"
+        },
+        {
+          "english": "severe",
+          "meaningKo": "심한, 큰"
+        },
+        {
+          "english": "labor",
+          "meaningKo": "진통, 산고"
+        },
+        {
+          "english": "give birth to",
+          "meaningKo": "낳다"
+        },
+        {
+          "english": "children",
+          "meaningKo": "아이들"
+        },
+        {
+          "english": "desire",
+          "meaningKo": "바라다, 원하다"
+        },
+        {
+          "english": "listen to ~",
+          "meaningKo": "~의 말을 듣다"
+        },
+        {
+          "english": "because of ~",
+          "meaningKo": "~ 때문에"
+        },
+        {
+          "english": "painful toil",
+          "meaningKo": "힘든 수고, 고된 일"
+        },
+        {
+          "english": "thorn",
+          "meaningKo": "가시"
+        },
+        {
+          "english": "thistle",
+          "meaningKo": "엉겅퀴"
+        },
+        {
+          "english": "field",
+          "meaningKo": "들, 밭"
+        },
+        {
+          "english": "sweat of your brow",
+          "meaningKo": "이마의 땀, 애쓴 수고"
+        },
+        {
+          "english": "return to ~",
+          "meaningKo": "~로 돌아가다"
+        },
+        {
+          "english": "since",
+          "meaningKo": "~이므로"
+        }
+      ]
+    },
+    {
+      "id": "leaving_eden",
+      "order": 4,
+      "titleKo": "에덴동산을 떠나요",
+      "titleEn": "Leaving Eden",
+      "summaryKo": "하나님이 아담과 하와에게 옷을 지어 입히시고, 에덴동산에서 내보내신 이야기예요.",
+      "narrativeKo": "아담은 아내의 이름을 하와라고 지었어요. 앞으로 태어날 모든 사람의 어머니가 될 것이기 때문이에요. 하나님은 아담과 하와에게 가죽옷을 만들어 입혀 주셨어요. 그리고 두 사람을 에덴동산에서 내보내셨답니다. 동산 동쪽에는 그룹 천사들과 불칼을 두어, 생명나무로 가는 길을 지키게 하셨어요.",
+      "narrativeEn": "The Lord God made garments of skin for Adam and his wife and clothed them.",
+      "verseRange": {
+        "start": 20,
+        "end": 24
+      },
+      "vocabulary": [
+        {
+          "english": "Eve",
+          "meaningKo": "하와"
+        },
+        {
+          "english": "the living",
+          "meaningKo": "살아있는 사람들, 생명 있는 존재들"
+        },
+        {
+          "english": "garment",
+          "meaningKo": "옷"
+        },
+        {
+          "english": "skin",
+          "meaningKo": "가죽"
+        },
+        {
+          "english": "clothe",
+          "meaningKo": "옷을 입히다"
+        },
+        {
+          "english": "one of us",
+          "meaningKo": "우리 중 하나"
+        },
+        {
+          "english": "reach out",
+          "meaningKo": "손을 뻗다"
+        },
+        {
+          "english": "hand",
+          "meaningKo": "손"
+        },
+        {
+          "english": "forever",
+          "meaningKo": "영원히"
+        },
+        {
+          "english": "banish",
+          "meaningKo": "내보내다, 쫓아내다"
+        },
+        {
+          "english": "drive out",
+          "meaningKo": "쫓아내다"
+        },
+        {
+          "english": "cherubim",
+          "meaningKo": "그룹 천사들"
+        },
+        {
+          "english": "flaming sword",
+          "meaningKo": "불타는 칼, 불칼"
+        },
+        {
+          "english": "flash back and forth",
+          "meaningKo": "번쩍이며 움직이다"
+        },
+        {
+          "english": "guard",
+          "meaningKo": "지키다"
+        },
+        {
+          "english": "the way to ~",
+          "meaningKo": "~로 가는 길"
+        }
+      ]
+    }
+  ]
+}

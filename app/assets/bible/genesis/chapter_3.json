@@ -25,12 +25,32 @@
           "meaningKo": "꾀가 많은, 교활한"
         },
         {
+          "english": "wild animal / wild animals",
+          "meaningKo": "들짐승, 야생 동물"
+        },
+        {
           "english": "any of ~",
           "meaningKo": "~ 중 어느 것도"
         },
         {
           "english": "really",
           "meaningKo": "정말로"
+        },
+        {
+          "english": "must not",
+          "meaningKo": "~하면 안 된다"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "garden",
+          "meaningKo": "동산, 정원"
         }
       ]
     },
@@ -38,7 +58,28 @@
       "number": 2,
       "english": "The woman said to the serpent, \"We may eat fruit from the trees in the garden,",
       "translationKo": "여자가 뱀에게 말했어요. “우리는 동산에 있는 나무 열매를 먹어도 돼.",
-      "vocabulary": []
+      "vocabulary": [
+        {
+          "english": "may",
+          "meaningKo": "~해도 된다"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "garden",
+          "meaningKo": "동산, 정원"
+        }
+      ]
     },
     {
       "number": 3,
@@ -46,12 +87,40 @@
       "translationKo": "하지만 하나님이 말씀하셨어. ‘동산 한가운데 있는 나무 열매만은 먹으면 안 돼. 만지지도 마. 그러면 죽게 될 거야.’”",
       "vocabulary": [
         {
+          "english": "must not",
+          "meaningKo": "~하면 안 된다"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "in the middle of",
+          "meaningKo": "~의 한가운데에"
+        },
+        {
+          "english": "garden",
+          "meaningKo": "동산, 정원"
+        },
+        {
           "english": "touch",
           "meaningKo": "만지다"
         },
         {
           "english": "or",
           "meaningKo": "그러지 않으면"
+        },
+        {
+          "english": "die",
+          "meaningKo": "죽다"
         }
       ]
     },
@@ -59,7 +128,20 @@
       "number": 4,
       "english": "\"You will not certainly die,\" the serpent said to the woman.",
       "translationKo": "뱀이 여자에게 말했어요. “너희는 절대 죽지 않아.",
-      "vocabulary": []
+      "vocabulary": [
+        {
+          "english": "certainly",
+          "meaningKo": "반드시, 확실히"
+        },
+        {
+          "english": "die",
+          "meaningKo": "죽다"
+        },
+        {
+          "english": "serpent",
+          "meaningKo": "뱀"
+        }
+      ]
     },
     {
       "number": 5,
@@ -90,12 +172,36 @@
       "translationKo": "여자가 보니 그 나무 열매는 먹음직스럽고 보기에도 좋았어요. 게다가 지혜롭게 해 줄 것 같아 탐이 났지요. 그래서 여자는 열매를 따서 먹었어요. 그리고 함께 있던 남편에게도 주었더니, 아담도 먹었답니다.",
       "vocabulary": [
         {
+          "english": "saw",
+          "meaningKo": "보았다 (see의 과거형)"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "good",
+          "meaningKo": "좋은"
+        },
+        {
           "english": "desirable",
           "meaningKo": "탐나는, 갖고 싶은"
         },
         {
           "english": "gain wisdom",
           "meaningKo": "지혜를 얻다"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
+        },
+        {
+          "english": "husband",
+          "meaningKo": "남편"
         }
       ]
     },
@@ -210,6 +316,22 @@
         {
           "english": "put here with ~",
           "meaningKo": "~와 함께 있게 하다"
+        },
+        {
+          "english": "give",
+          "meaningKo": "주다"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
         }
       ]
     },
@@ -234,8 +356,24 @@
       "translationKo": "하나님이 뱀에게 말씀하셨어요. “네가 이런 일을 했으니, 모든 가축과 들짐승 중에서 네가 가장 저주받을 것이다. 너는 배로 기어 다니고, 살아있는 동안 평생 흙을 먹게 될 것이다.",
       "vocabulary": [
         {
+          "english": "because",
+          "meaningKo": "왜냐하면, ~때문에"
+        },
+        {
           "english": "curse",
           "meaningKo": "저주하다"
+        },
+        {
+          "english": "above",
+          "meaningKo": "~보다 더"
+        },
+        {
+          "english": "livestock",
+          "meaningKo": "가축"
+        },
+        {
+          "english": "wild animal / wild animals",
+          "meaningKo": "들짐승, 야생 동물"
         },
         {
           "english": "crawl",
@@ -244,6 +382,10 @@
         {
           "english": "belly",
           "meaningKo": "배"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
         },
         {
           "english": "all the days of your life",
@@ -342,12 +484,24 @@
       "translationKo": "땅은 네게 가시덤불과 엉겅퀴를 내고, 너는 들에서 자란 풀을 먹게 될 것이다.",
       "vocabulary": [
         {
+          "english": "produce",
+          "meaningKo": "내다, 만들어내다"
+        },
+        {
           "english": "thorn",
           "meaningKo": "가시"
         },
         {
           "english": "thistle",
           "meaningKo": "엉겅퀴"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
+        },
+        {
+          "english": "plant / plants",
+          "meaningKo": "식물, 풀"
         },
         {
           "english": "field",
@@ -380,8 +534,28 @@
       "translationKo": "아담은 아내의 이름을 하와라고 지었어요. 하와가 앞으로 태어날 모든 사람의 어머니가 될 것이기 때문이에요.",
       "vocabulary": [
         {
+          "english": "name",
+          "meaningKo": "이름을 지어 주다"
+        },
+        {
+          "english": "wife",
+          "meaningKo": "아내"
+        },
+        {
           "english": "Eve",
           "meaningKo": "하와"
+        },
+        {
+          "english": "because",
+          "meaningKo": "왜냐하면, ~때문에"
+        },
+        {
+          "english": "become",
+          "meaningKo": "~이 되다"
+        },
+        {
+          "english": "mother",
+          "meaningKo": "어머니"
         },
         {
           "english": "the living",
@@ -497,6 +671,10 @@
           "meaningKo": "꾀가 많은, 교활한"
         },
         {
+          "english": "wild animal / wild animals",
+          "meaningKo": "들짐승, 야생 동물"
+        },
+        {
           "english": "any of ~",
           "meaningKo": "~ 중 어느 것도"
         },
@@ -505,12 +683,48 @@
           "meaningKo": "정말로"
         },
         {
+          "english": "must not",
+          "meaningKo": "~하면 안 된다"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "garden",
+          "meaningKo": "동산, 정원"
+        },
+        {
+          "english": "may",
+          "meaningKo": "~해도 된다"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "in the middle of",
+          "meaningKo": "~의 한가운데에"
+        },
+        {
           "english": "touch",
           "meaningKo": "만지다"
         },
         {
           "english": "or",
           "meaningKo": "그러지 않으면"
+        },
+        {
+          "english": "die",
+          "meaningKo": "죽다"
+        },
+        {
+          "english": "certainly",
+          "meaningKo": "반드시, 확실히"
         },
         {
           "english": "knows that ~",
@@ -544,12 +758,36 @@
       },
       "vocabulary": [
         {
+          "english": "saw",
+          "meaningKo": "보았다 (see의 과거형)"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "good",
+          "meaningKo": "좋은"
+        },
+        {
           "english": "desirable",
           "meaningKo": "탐나는, 갖고 싶은"
         },
         {
           "english": "gain wisdom",
           "meaningKo": "지혜를 얻다"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
+        },
+        {
+          "english": "husband",
+          "meaningKo": "남편"
         },
         {
           "english": "realize",
@@ -639,6 +877,22 @@
           "meaningKo": "~와 함께 있게 하다"
         },
         {
+          "english": "give",
+          "meaningKo": "주다"
+        },
+        {
+          "english": "fruit",
+          "meaningKo": "열매, 과일"
+        },
+        {
+          "english": "tree / trees",
+          "meaningKo": "나무"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
+        },
+        {
           "english": "ask",
           "meaningKo": "묻다"
         },
@@ -662,8 +916,24 @@
       },
       "vocabulary": [
         {
+          "english": "because",
+          "meaningKo": "왜냐하면, ~때문에"
+        },
+        {
           "english": "curse",
           "meaningKo": "저주하다"
+        },
+        {
+          "english": "above",
+          "meaningKo": "~보다 더"
+        },
+        {
+          "english": "livestock",
+          "meaningKo": "가축"
+        },
+        {
+          "english": "wild animal / wild animals",
+          "meaningKo": "들짐승, 야생 동물"
         },
         {
           "english": "crawl",
@@ -672,6 +942,10 @@
         {
           "english": "belly",
           "meaningKo": "배"
+        },
+        {
+          "english": "eat",
+          "meaningKo": "먹다"
         },
         {
           "english": "all the days of your life",
@@ -742,12 +1016,20 @@
           "meaningKo": "힘든 수고, 고된 일"
         },
         {
+          "english": "produce",
+          "meaningKo": "내다, 만들어내다"
+        },
+        {
           "english": "thorn",
           "meaningKo": "가시"
         },
         {
           "english": "thistle",
           "meaningKo": "엉겅퀴"
+        },
+        {
+          "english": "plant / plants",
+          "meaningKo": "식물, 풀"
         },
         {
           "english": "field",
@@ -781,8 +1063,28 @@
       },
       "vocabulary": [
         {
+          "english": "name",
+          "meaningKo": "이름을 지어 주다"
+        },
+        {
+          "english": "wife",
+          "meaningKo": "아내"
+        },
+        {
           "english": "Eve",
           "meaningKo": "하와"
+        },
+        {
+          "english": "because",
+          "meaningKo": "왜냐하면, ~때문에"
+        },
+        {
+          "english": "become",
+          "meaningKo": "~이 되다"
+        },
+        {
+          "english": "mother",
+          "meaningKo": "어머니"
         },
         {
           "english": "the living",

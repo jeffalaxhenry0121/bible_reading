@@ -14,8 +14,13 @@
 |------|-----|
 | serpent | 뱀 |
 | crafty | 꾀가 많은, 교활한 |
+| wild animal / wild animals | 들짐승, 야생 동물 |
 | any of ~ | ~ 중 어느 것도 |
 | really | 정말로 |
+| must not | ~하면 안 된다 |
+| eat | 먹다 |
+| tree / trees | 나무 |
+| garden | 동산, 정원 |
 
 ---
 
@@ -25,7 +30,13 @@
 
 여자가 뱀에게 말했어요. “우리는 동산에 있는 나무 열매를 먹어도 돼.
 
-*(새 단어 없음 — 앞에서 나온 말들이에요.)*
+| 영어 | 뜻 |
+|------|-----|
+| may | ~해도 된다 |
+| eat | 먹다 |
+| fruit | 열매, 과일 |
+| tree / trees | 나무 |
+| garden | 동산, 정원 |
 
 ---
 
@@ -37,8 +48,15 @@
 
 | 영어 | 뜻 |
 |------|-----|
+| must not | ~하면 안 된다 |
+| eat | 먹다 |
+| fruit | 열매, 과일 |
+| tree / trees | 나무 |
+| in the middle of | ~의 한가운데에 |
+| garden | 동산, 정원 |
 | touch | 만지다 |
 | or | 그러지 않으면 |
+| die | 죽다 |
 
 ---
 
@@ -48,7 +66,11 @@
 
 뱀이 여자에게 말했어요. “너희는 절대 죽지 않아.
 
-*(새 단어 없음 — 앞에서 나온 말들이에요.)*
+| 영어 | 뜻 |
+|------|-----|
+| certainly | 반드시, 확실히 |
+| die | 죽다 |
+| serpent | 뱀 |
 
 ---
 
@@ -75,8 +97,14 @@
 
 | 영어 | 뜻 |
 |------|-----|
+| saw | 보았다 (see의 과거형) |
+| fruit | 열매, 과일 |
+| tree / trees | 나무 |
+| good | 좋은 |
 | desirable | 탐나는, 갖고 싶은 |
 | gain wisdom | 지혜를 얻다 |
+| eat | 먹다 |
+| husband | 남편 |
 
 ---
 
@@ -161,6 +189,10 @@
 | 영어 | 뜻 |
 |------|-----|
 | put here with ~ | ~와 함께 있게 하다 |
+| give | 주다 |
+| fruit | 열매, 과일 |
+| tree / trees | 나무 |
+| eat | 먹다 |
 
 ---
 
@@ -185,9 +217,14 @@
 
 | 영어 | 뜻 |
 |------|-----|
+| because | 왜냐하면, ~때문에 |
 | curse | 저주하다 |
+| above | ~보다 더 |
+| livestock | 가축 |
+| wild animal / wild animals | 들짐승, 야생 동물 |
 | crawl | 기어 다니다 |
 | belly | 배 |
+| eat | 먹다 |
 | all the days of your life | 살아있는 동안, 평생 |
 
 ---
@@ -249,8 +286,11 @@
 
 | 영어 | 뜻 |
 |------|-----|
+| produce | 내다, 만들어내다 |
 | thorn | 가시 |
 | thistle | 엉겅퀴 |
+| eat | 먹다 |
+| plant / plants | 식물, 풀 |
 | field | 들, 밭 |
 
 ---
@@ -277,7 +317,12 @@
 
 | 영어 | 뜻 |
 |------|-----|
+| name | 이름을 지어 주다 |
+| wife | 아내 |
 | Eve | 하와 |
+| because | 왜냐하면, ~때문에 |
+| become | ~이 되다 |
+| mother | 어머니 |
 | the living | 살아있는 사람들, 생명 있는 존재들 |
 
 ---

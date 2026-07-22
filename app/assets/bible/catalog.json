@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "bundledRevision": 7,
+  "bundledRevision": 8,
   "chapters": [
     {
       "id": "genesis_1",
       "bookId": "genesis",
       "chapter": 1,
-      "revision": 2,
+      "revision": 3,
       "assetPath": "assets/bible/genesis/chapter_1.json"
     },
     {
       "id": "genesis_2",
       "bookId": "genesis",
       "chapter": 2,
-      "revision": 4,
+      "revision": 5,
       "assetPath": "assets/bible/genesis/chapter_2.json"
     },
     {
       "id": "genesis_3",
       "bookId": "genesis",
       "chapter": 3,
-      "revision": 4,
+      "revision": 5,
       "assetPath": "assets/bible/genesis/chapter_3.json"
     }
   ]
